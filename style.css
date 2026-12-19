@@ -40,7 +40,7 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
 /* Masonry: columns are filled by app.js, shortest column first */
 .wall { display: flex; gap: var(--gap); align-items: flex-start; }
 .col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--gap); }
-.piece { display: block; background: #fafafa; }
+.piece { display: block; background: #fff; }
 .piece img { width: 100%; height: auto; transition: opacity .2s; }
 .piece:hover img { opacity: .88; }
 
