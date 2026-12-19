@@ -113,12 +113,12 @@ function aboutPage() {
     const slot = make('section', null, 'slot'), body = make('div');
     slot.append(make('h2', title), body); fill(body, text); box.append(slot);
   }
-  // Channels: Instagram, Facebook, email, in that order. Each shows only once it has a value.
+  // Channels: every link shown the same way (domain/handle), email last. Each shows only once it has a value.
   const channels = [];
-  const ig = filled(about.instagram);
-  if (ig) channels.push([ig, safeUrl(ig) || 'https://www.instagram.com/' + ig.replace(/^@/, '') + '/']);
-  const fb = safeUrl(filled(about.facebook));
-  if (fb) channels.push([fb.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), fb]);
+  for (const key of ['instagram', 'facebook', 'tiktok', 'youtube']) {
+    const url = safeUrl(filled(about[key]));
+    if (url) channels.push([url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), url]);
+  }
   const email = filled(about.email);
   if (email && email.includes('@')) channels.push([email, 'mailto:' + email]);
   if (channels.length) {
