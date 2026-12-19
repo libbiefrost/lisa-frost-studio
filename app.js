@@ -311,8 +311,8 @@ let lastCols = 0;
 addEventListener('resize', () => { buildMenus(); const n = columnCount(); if (n !== lastCols) { lastCols = n; buildCols(); draw(); } });
 
 Promise.all([
-  fetch('artwork.json').then(r => { if (!r.ok) throw Error('Could not read artwork.json'); return r.json(); }),
-  fetch('content.json').then(r => { if (!r.ok) throw Error('Could not read content.json'); return r.json(); }),
+  fetch('artwork.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error('Could not read artwork.json'); return r.json(); }),
+  fetch('content.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error('Could not read content.json'); return r.json(); }),
 ]).then(([art, text]) => {
   data = art; content = text; items = data.items.filter(x => x.format === 'image' || !x.format);
   for (const item of items) byId[item.id] = item;
