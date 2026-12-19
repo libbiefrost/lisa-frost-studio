@@ -8820,52 +8820,6 @@
       "light": 0.964
     },
     {
-      "id": "lf-be9ff48bec00",
-      "title": "Birthday Celebration / Birthday Frostini",
-      "width": 787,
-      "height": 1050,
-      "collections": [
-        "Birthday Celebration"
-      ],
-      "tags": [],
-      "colors": [],
-      "source_path": "Birthday Celebration/Birthday Frostini.png",
-      "drive_id": "1mbsqumke5bKGEwa3B2XDerH8KMJazrc0",
-      "format": "image",
-      "file": "photos/lf-be9ff48bec00.webp",
-      "section": "objects",
-      "series": "Birthday Celebration",
-      "display_title": "Birthday Frostini",
-      "medium": "Objects",
-      "subjects": [],
-      "year": null,
-      "hue": 335,
-      "light": 0.968
-    },
-    {
-      "id": "lf-043694691f6b",
-      "title": "Birthday Celebration / Birthday Frostini with Vanilla Scoop-1",
-      "width": 787,
-      "height": 1050,
-      "collections": [
-        "Birthday Celebration"
-      ],
-      "tags": [],
-      "colors": [],
-      "source_path": "Birthday Celebration/Birthday Frostini with Vanilla Scoop-1.png",
-      "drive_id": "1MMMQWGwtCkOCaw2IzQcvK4tiZSnykgS-",
-      "format": "image",
-      "file": "photos/lf-043694691f6b.webp",
-      "section": "objects",
-      "series": "Birthday Celebration",
-      "display_title": "Birthday Frostini with Vanilla Scoop-1",
-      "medium": "Objects",
-      "subjects": [],
-      "year": null,
-      "hue": 335,
-      "light": 0.964
-    },
-    {
       "id": "lf-b5e541f08be3",
       "title": "Banners_Fall / TH Gobble Gobble with feathers",
       "width": 787,
@@ -11536,29 +11490,6 @@
       "light": 0.756
     },
     {
-      "id": "lf-934ef5df460b",
-      "title": "Birthday Celebration / Handcrafted Birthday Hats in Studio White",
-      "width": 1050,
-      "height": 848,
-      "collections": [
-        "Birthday Celebration"
-      ],
-      "tags": [],
-      "colors": [],
-      "source_path": "Birthday Celebration/Handcrafted Birthday Hats in Studio White.png",
-      "drive_id": "1rmt1kuQCzb1pJG11LetCSWmKmKAoMSrm",
-      "format": "image",
-      "file": "photos/lf-934ef5df460b.webp",
-      "section": "objects",
-      "series": "Birthday Celebration",
-      "display_title": "Handcrafted Birthday Hats in Studio White",
-      "medium": "Objects",
-      "subjects": [],
-      "year": null,
-      "hue": 345,
-      "light": 0.921
-    },
-    {
       "id": "lf-c493a112a819",
       "title": "Banners_2022 / Puffy Hearts Shamrocks B",
       "width": 1050,
@@ -12549,29 +12480,6 @@
       "year": 2015,
       "hue": 35,
       "light": 0.855
-    },
-    {
-      "id": "lf-045373672a7a",
-      "title": "Banners_2015 / Birthday Banner on Black",
-      "width": 592,
-      "height": 1050,
-      "collections": [
-        "Banners_2015"
-      ],
-      "tags": [],
-      "colors": [],
-      "source_path": "Banners_2015/Birthday Banner on Black.png",
-      "drive_id": "1qKxIacUCJRdxW9desg1AM_OGOE2UYgRt",
-      "format": "image",
-      "file": "photos/lf-045373672a7a.webp",
-      "section": "objects",
-      "series": "Banners",
-      "display_title": "Birthday Banner on Black",
-      "medium": "Banners & textiles",
-      "subjects": [],
-      "year": 2015,
-      "hue": 25,
-      "light": 0.741
     },
     {
       "id": "lf-3318addb0ef5",
