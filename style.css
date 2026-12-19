@@ -42,7 +42,7 @@ h1, h2, p { margin: 0; font-weight: 400; }
 .brand { font-family: "Lisa Frost", var(--typeface); color: var(--red); font-size: 22px; line-height: 1; }
 nav { display: flex; align-items: center; gap: 22px; }
 nav a, .control-toggle { color: var(--grey); transition: color .15s; }
-.control-toggle { padding: 12px 0; }
+.control-toggle { padding: 12px 0; max-width: 14em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .control-toggle:hover, .control-toggle[aria-expanded="true"], .control-toggle.active { color: var(--ink); }
 .control { position: relative; }
 .cols { display: flex; align-items: center; gap: 14px; margin-right: 6px; }
@@ -111,9 +111,13 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
   :root { --edge: 16px; --gap: 10px; }
   .focus img { max-height: 70vh; }
   .prose { margin-top: 24px; }
-  nav { gap: 16px; }
+  nav { gap: 14px; }
   .col-pick[data-n="6"], .col-pick[data-n="8"] { display: none; }
-  .cols { gap: 8px; }
+  /* Small dots, but a full fingertip to tap */
+  .cols { gap: 2px; margin-right: 0; }
+  .col-pick { min-height: 44px; min-width: 30px; justify-content: center; }
+  .site-header { height: 52px; }
+  .brand, nav a, .control-toggle { padding: 14px 0; }
   .menu { position: fixed; left: var(--edge); right: var(--edge); top: 58px; min-width: 0; }
 }
 

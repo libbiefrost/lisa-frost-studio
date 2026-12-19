@@ -11,7 +11,8 @@ let sortBy = 'shuffle';     // 'shuffle' | 'color' | 'light' | 'newest' | 'oldes
 // Columns the visitor picked (2, 4, 6 or 8), kept for the visit. Phones offer 2 and 4.
 const COLS = [2, 4, 6, 8];
 let cols = (() => { try { const v = +sessionStorage.getItem('lf.cols'); return COLS.includes(v) ? v : 4; } catch { return 4; } })();
-const colCap = () => innerWidth < 700 ? 4 : innerWidth < 1024 ? 6 : 8;
+const colCap = () => innerWidth < 768 ? 4 : innerWidth < 1024 ? 6 : 8;
+const phone = () => innerWidth < 768;
 
 // ---- Edit mode state (removals are kept in this browser only) ----
 let removed = [], showRemoved = false, lastRemoved = null, storageNotice = '';
@@ -133,9 +134,10 @@ function buildMenus() {
     menuButton('Oldest first', sortBy === 'oldest', () => { sortBy = 'oldest'; }),
   );
   const ft = document.querySelector('[data-menu="filter"]'), st = document.querySelector('[data-menu="sort"]');
-  ft.textContent = filter ? filter.value : 'Filter';
+  // On phones the buttons keep their short names (black when in use) so the header fits.
+  ft.textContent = filter && !phone() ? filter.value : 'Filter';
   ft.classList.toggle('active', !!filter);
-  st.textContent = { shuffle: 'Sort', color: 'Color', light: 'Light to dark', newest: 'Newest', oldest: 'Oldest' }[sortBy];
+  st.textContent = phone() ? 'Sort' : { shuffle: 'Sort', color: 'Color', light: 'Light to dark', newest: 'Newest', oldest: 'Oldest' }[sortBy];
   st.classList.toggle('active', sortBy !== 'shuffle');
 }
 function closeMenus() {
@@ -299,7 +301,7 @@ function buildCols() {
   }));
 }
 let lastCols = 0;
-addEventListener('resize', () => { const n = columnCount(); if (n !== lastCols) { lastCols = n; buildCols(); draw(); } });
+addEventListener('resize', () => { buildMenus(); const n = columnCount(); if (n !== lastCols) { lastCols = n; buildCols(); draw(); } });
 
 Promise.all([
   fetch('artwork.json').then(r => { if (!r.ok) throw Error('Could not read artwork.json'); return r.json(); }),
