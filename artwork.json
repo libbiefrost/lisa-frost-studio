@@ -23,7 +23,12 @@
       "file": "photos/lf-e26716c4e4e1.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2019,
+      "hue": 35,
+      "light": 0.656
     },
     {
       "id": "lf-505259bcfff1",
@@ -46,7 +51,12 @@
       "file": "photos/lf-505259bcfff1.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2023,
+      "hue": 55,
+      "light": 0.77
     },
     {
       "id": "lf-c349f98d970c",
@@ -69,7 +79,12 @@
       "file": "photos/lf-c349f98d970c.webp",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "CarrytheFaith"
+      "display_title": "CarrytheFaith",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.751
     },
     {
       "id": "lf-51b30b8031ae",
@@ -92,7 +107,12 @@
       "file": "photos/lf-51b30b8031ae.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2021,
+      "hue": 45,
+      "light": 0.695
     },
     {
       "id": "lf-e8617bfc4f69",
@@ -115,7 +135,12 @@
       "file": "photos/lf-e8617bfc4f69.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2024,
+      "hue": 215,
+      "light": 0.554
     },
     {
       "id": "lf-1ad66f85f511",
@@ -138,7 +163,14 @@
       "file": "photos/lf-1ad66f85f511.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Bev"
+      "display_title": "Bev",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.667
     },
     {
       "id": "lf-a738a0b63331",
@@ -161,7 +193,14 @@
       "file": "photos/lf-a738a0b63331.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Don"
+      "display_title": "Don",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.666
     },
     {
       "id": "lf-540c17e63178",
@@ -184,7 +223,14 @@
       "file": "photos/lf-540c17e63178.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Joy"
+      "display_title": "Joy",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.667
     },
     {
       "id": "lf-5000715da09f",
@@ -207,7 +253,14 @@
       "file": "photos/lf-5000715da09f.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Sue"
+      "display_title": "Sue",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.622
     },
     {
       "id": "lf-e1d7049e23a7",
@@ -229,7 +282,12 @@
       "file": "photos/lf-e1d7049e23a7.webp",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "To No Avail 2026"
+      "display_title": "To No Avail 2026",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": 2026,
+      "hue": 215,
+      "light": 0.885
     },
     {
       "id": "lf-8871e5005975",
@@ -252,7 +310,14 @@
       "file": "photos/lf-8871e5005975.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Erin"
+      "display_title": "Erin",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.624
     },
     {
       "id": "lf-19a05354b411",
@@ -275,7 +340,14 @@
       "file": "photos/lf-19a05354b411.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Lynn"
+      "display_title": "Lynn",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 45,
+      "light": 0.634
     },
     {
       "id": "lf-7b0a001abb8c",
@@ -298,7 +370,14 @@
       "file": "photos/lf-7b0a001abb8c.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Mary"
+      "display_title": "Mary",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.656
     },
     {
       "id": "lf-65c6e2088476",
@@ -321,7 +400,14 @@
       "file": "photos/lf-65c6e2088476.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Mike"
+      "display_title": "Mike",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.626
     },
     {
       "id": "lf-3c67e58dfe4a",
@@ -344,7 +430,14 @@
       "file": "photos/lf-3c67e58dfe4a.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Nina"
+      "display_title": "Nina",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.683
     },
     {
       "id": "lf-1059bb6f2eb0",
@@ -367,7 +460,12 @@
       "file": "photos/lf-1059bb6f2eb0.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Lilah 30x30 2025a"
+      "display_title": "Lilah 30x30 2025a",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2025,
+      "hue": 55,
+      "light": 0.864
     },
     {
       "id": "lf-006c4b485ca0",
@@ -390,7 +488,12 @@
       "file": "photos/lf-006c4b485ca0.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Late Summer 2025a"
+      "display_title": "Late Summer 2025a",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2025,
+      "hue": 35,
+      "light": 0.762
     },
     {
       "id": "lf-ec442bef8244",
@@ -413,7 +516,14 @@
       "file": "photos/lf-ec442bef8244.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Avery"
+      "display_title": "Avery",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.602
     },
     {
       "id": "lf-d211c9f259d2",
@@ -436,7 +546,14 @@
       "file": "photos/lf-d211c9f259d2.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Cindy"
+      "display_title": "Cindy",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.661
     },
     {
       "id": "lf-2a7801b012ef",
@@ -459,7 +576,14 @@
       "file": "photos/lf-2a7801b012ef.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Emily"
+      "display_title": "Emily",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.643
     },
     {
       "id": "lf-1250e304d689",
@@ -482,7 +606,14 @@
       "file": "photos/lf-1250e304d689.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Jacob"
+      "display_title": "Jacob",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.577
     },
     {
       "id": "lf-c03e56a62a1b",
@@ -505,7 +636,14 @@
       "file": "photos/lf-c03e56a62a1b.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Julia"
+      "display_title": "Julia",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.615
     },
     {
       "id": "lf-3fc40e19672c",
@@ -528,7 +666,14 @@
       "file": "photos/lf-3fc40e19672c.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Kathy"
+      "display_title": "Kathy",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.651
     },
     {
       "id": "lf-70a0de56aaba",
@@ -551,7 +696,14 @@
       "file": "photos/lf-70a0de56aaba.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Katie"
+      "display_title": "Katie",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.658
     },
     {
       "id": "lf-5171c56f6a2f",
@@ -574,7 +726,14 @@
       "file": "photos/lf-5171c56f6a2f.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Kevin"
+      "display_title": "Kevin",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.631
     },
     {
       "id": "lf-a48c93af10d2",
@@ -597,7 +756,14 @@
       "file": "photos/lf-a48c93af10d2.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Maria"
+      "display_title": "Maria",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.648
     },
     {
       "id": "lf-432cd36a1f69",
@@ -620,7 +786,14 @@
       "file": "photos/lf-432cd36a1f69.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Missy"
+      "display_title": "Missy",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.606
     },
     {
       "id": "lf-32768da7899c",
@@ -643,7 +816,14 @@
       "file": "photos/lf-32768da7899c.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Sarah"
+      "display_title": "Sarah",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.585
     },
     {
       "id": "lf-27662b8f2107",
@@ -666,7 +846,14 @@
       "file": "photos/lf-27662b8f2107.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Shana"
+      "display_title": "Shana",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.587
     },
     {
       "id": "lf-289fb342258a",
@@ -689,7 +876,14 @@
       "file": "photos/lf-289fb342258a.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Tracy"
+      "display_title": "Tracy",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.664
     },
     {
       "id": "lf-d430f9417c51",
@@ -711,7 +905,15 @@
       "file": "photos/lf-d430f9417c51.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Fur Baby Mom 2026A"
+      "display_title": "Fur Baby Mom 2026A",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits",
+        "Animals"
+      ],
+      "year": 2026,
+      "hue": 215,
+      "light": 0.751
     },
     {
       "id": "lf-cea748a9f2e1",
@@ -734,7 +936,14 @@
       "file": "photos/lf-cea748a9f2e1.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Andrew"
+      "display_title": "Andrew",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.681
     },
     {
       "id": "lf-ba1e25c53006",
@@ -757,7 +966,14 @@
       "file": "photos/lf-ba1e25c53006.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Eunice"
+      "display_title": "Eunice",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.707
     },
     {
       "id": "lf-ffeac0f7afc8",
@@ -780,7 +996,14 @@
       "file": "photos/lf-ffeac0f7afc8.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Johnny"
+      "display_title": "Johnny",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.661
     },
     {
       "id": "lf-c9ba06b2e5ee",
@@ -803,7 +1026,14 @@
       "file": "photos/lf-c9ba06b2e5ee.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Mama T"
+      "display_title": "Mama T",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.651
     },
     {
       "id": "lf-8e044bc4b563",
@@ -826,7 +1056,14 @@
       "file": "photos/lf-8e044bc4b563.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Sherry"
+      "display_title": "Sherry",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.642
     },
     {
       "id": "lf-64775730084c",
@@ -849,7 +1086,14 @@
       "file": "photos/lf-64775730084c.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Le Bouchon ChicagoA"
+      "display_title": "Le Bouchon ChicagoA",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 235,
+      "light": 0.722
     },
     {
       "id": "lf-8566c5b3976a",
@@ -872,7 +1116,14 @@
       "file": "photos/lf-8566c5b3976a.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Armando"
+      "display_title": "Armando",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.647
     },
     {
       "id": "lf-77608c4b3b33",
@@ -895,7 +1146,14 @@
       "file": "photos/lf-77608c4b3b33.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Belinda"
+      "display_title": "Belinda",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.614
     },
     {
       "id": "lf-0aa0de45d46c",
@@ -918,7 +1176,14 @@
       "file": "photos/lf-0aa0de45d46c.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Bernice"
+      "display_title": "Bernice",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.564
     },
     {
       "id": "lf-bbfe0d28251d",
@@ -941,7 +1206,14 @@
       "file": "photos/lf-bbfe0d28251d.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Del Sur Chicago 2025a"
+      "display_title": "Del Sur Chicago 2025a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2025,
+      "hue": 205,
+      "light": 0.849
     },
     {
       "id": "lf-12151e91a213",
@@ -964,7 +1236,14 @@
       "file": "photos/lf-12151e91a213.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Mom cake bubbes 2026A"
+      "display_title": "Mom cake bubbes 2026A",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 225,
+      "light": 0.818
     },
     {
       "id": "lf-85c1c0288113",
@@ -987,7 +1266,15 @@
       "file": "photos/lf-85c1c0288113.webp",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "Land of Lincoln 2023"
+      "display_title": "Land of Lincoln 2023",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits",
+        "Places"
+      ],
+      "year": 2023,
+      "hue": null,
+      "light": 0.765
     },
     {
       "id": "lf-22f28e42571a",
@@ -1010,7 +1297,12 @@
       "file": "photos/lf-22f28e42571a.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "He gave me the worldA"
+      "display_title": "He gave me the worldA",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": null,
+      "hue": 195,
+      "light": 0.819
     },
     {
       "id": "lf-d848a0072616",
@@ -1033,7 +1325,14 @@
       "file": "photos/lf-d848a0072616.webp",
       "section": "practice",
       "series": "31-Day Portrait Challenge",
-      "display_title": "Father Kaim"
+      "display_title": "Father Kaim",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.52
     },
     {
       "id": "lf-51501b1ff85b",
@@ -1056,7 +1355,14 @@
       "file": "photos/lf-51501b1ff85b.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Fish Fry"
+      "display_title": "Fish Fry",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals"
+      ],
+      "year": 2026,
+      "hue": 215,
+      "light": 0.826
     },
     {
       "id": "lf-c1a4651202ac",
@@ -1079,7 +1385,12 @@
       "file": "photos/lf-c1a4651202ac.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2022,
+      "hue": 25,
+      "light": 0.729
     },
     {
       "id": "lf-2d3a1f1f03e5",
@@ -1101,7 +1412,14 @@
       "file": "photos/lf-2d3a1f1f03e5.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Petal RockerA"
+      "display_title": "Petal RockerA",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 345,
+      "light": 0.937
     },
     {
       "id": "lf-223b8cf858b4",
@@ -1124,7 +1442,12 @@
       "file": "photos/lf-223b8cf858b4.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "ART Cart 2007A"
+      "display_title": "ART Cart 2007A",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2007,
+      "hue": 5,
+      "light": 0.823
     },
     {
       "id": "lf-3f96b0c6290d",
@@ -1147,7 +1470,12 @@
       "file": "photos/lf-3f96b0c6290d.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Art Cart 2007B"
+      "display_title": "Art Cart 2007B",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2007,
+      "hue": 205,
+      "light": 0.837
     },
     {
       "id": "lf-1a435320c0fb",
@@ -1170,7 +1498,12 @@
       "file": "photos/lf-1a435320c0fb.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Art Cart 2007C"
+      "display_title": "Art Cart 2007C",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2007,
+      "hue": 35,
+      "light": 0.803
     },
     {
       "id": "lf-6cb39c6981ee",
@@ -1193,7 +1526,12 @@
       "file": "photos/lf-6cb39c6981ee.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Mug and Pastry"
+      "display_title": "Mug and Pastry",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 45,
+      "light": 0.827
     },
     {
       "id": "lf-56b4796fdb73",
@@ -1216,7 +1554,14 @@
       "file": "photos/lf-56b4796fdb73.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Nativity Scene"
+      "display_title": "Nativity Scene",
+      "medium": "Paintings",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2026,
+      "hue": 205,
+      "light": 0.759
     },
     {
       "id": "lf-2cb54a606f29",
@@ -1239,7 +1584,12 @@
       "file": "photos/lf-2cb54a606f29.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Pizza and Cola"
+      "display_title": "Pizza and Cola",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.719
     },
     {
       "id": "lf-d468cf6a5614",
@@ -1262,7 +1612,12 @@
       "file": "photos/lf-d468cf6a5614.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Whimsy Chest 2006"
+      "display_title": "Whimsy Chest 2006",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2006,
+      "hue": 35,
+      "light": 0.795
     },
     {
       "id": "lf-9a5c2e561b9e",
@@ -1284,7 +1639,14 @@
       "file": "photos/lf-9a5c2e561b9e.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Bunny Platter"
+      "display_title": "Bunny Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 65,
+      "light": 0.893
     },
     {
       "id": "lf-0ab2192174f6",
@@ -1307,7 +1669,12 @@
       "file": "photos/lf-0ab2192174f6.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 25,
+      "light": 0.699
     },
     {
       "id": "lf-cfcf87963eb1",
@@ -1330,7 +1697,12 @@
       "file": "photos/lf-cfcf87963eb1.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 355,
+      "light": 0.665
     },
     {
       "id": "lf-a0346530fdf1",
@@ -1353,7 +1725,12 @@
       "file": "photos/lf-a0346530fdf1.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.705
     },
     {
       "id": "lf-e24717d00ea3",
@@ -1376,7 +1753,12 @@
       "file": "photos/lf-e24717d00ea3.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.752
     },
     {
       "id": "lf-443c9d312843",
@@ -1399,7 +1781,12 @@
       "file": "photos/lf-443c9d312843.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 355,
+      "light": 0.525
     },
     {
       "id": "lf-5249ba260af7",
@@ -1422,7 +1809,12 @@
       "file": "photos/lf-5249ba260af7.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.766
     },
     {
       "id": "lf-e7d31ed6ce4e",
@@ -1445,7 +1837,12 @@
       "file": "photos/lf-e7d31ed6ce4e.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.726
     },
     {
       "id": "lf-7954bd72b4af",
@@ -1467,7 +1864,12 @@
       "file": "photos/lf-7954bd72b4af.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 355,
+      "light": 0.845
     },
     {
       "id": "lf-8c4ad92ad662",
@@ -1489,7 +1891,12 @@
       "file": "photos/lf-8c4ad92ad662.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": null,
+      "light": 0.761
     },
     {
       "id": "lf-ea9a3684de50",
@@ -1512,7 +1919,12 @@
       "file": "photos/lf-ea9a3684de50.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 15,
+      "light": 0.683
     },
     {
       "id": "lf-8f9edb36ba46",
@@ -1535,7 +1947,12 @@
       "file": "photos/lf-8f9edb36ba46.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.772
     },
     {
       "id": "lf-fa69359da9df",
@@ -1558,7 +1975,12 @@
       "file": "photos/lf-fa69359da9df.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.779
     },
     {
       "id": "lf-fdc91db1dbf8",
@@ -1581,7 +2003,12 @@
       "file": "photos/lf-fdc91db1dbf8.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.82
     },
     {
       "id": "lf-6c050a632044",
@@ -1604,7 +2031,12 @@
       "file": "photos/lf-6c050a632044.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.839
     },
     {
       "id": "lf-30fb0be8e239",
@@ -1627,7 +2059,12 @@
       "file": "photos/lf-30fb0be8e239.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 85,
+      "light": 0.791
     },
     {
       "id": "lf-27185717c357",
@@ -1650,7 +2087,12 @@
       "file": "photos/lf-27185717c357.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.852
     },
     {
       "id": "lf-0ba114cfc4c7",
@@ -1672,7 +2114,12 @@
       "file": "photos/lf-0ba114cfc4c7.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": null,
+      "light": 0.867
     },
     {
       "id": "lf-eaccc9738cad",
@@ -1694,7 +2141,12 @@
       "file": "photos/lf-eaccc9738cad.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.828
     },
     {
       "id": "lf-297544908d40",
@@ -1716,7 +2168,12 @@
       "file": "photos/lf-297544908d40.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.863
     },
     {
       "id": "lf-46cc514c54ff",
@@ -1738,7 +2195,12 @@
       "file": "photos/lf-46cc514c54ff.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2026,
+      "hue": null,
+      "light": 0.795
     },
     {
       "id": "lf-2fde713d2476",
@@ -1760,7 +2222,12 @@
       "file": "photos/lf-2fde713d2476.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2025,
+      "hue": 335,
+      "light": 0.913
     },
     {
       "id": "lf-a8f87c53e74f",
@@ -1783,7 +2250,12 @@
       "file": "photos/lf-a8f87c53e74f.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2025,
+      "hue": 355,
+      "light": 0.751
     },
     {
       "id": "lf-21c9525f8b55",
@@ -1806,7 +2278,12 @@
       "file": "photos/lf-21c9525f8b55.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2025,
+      "hue": 5,
+      "light": 0.717
     },
     {
       "id": "lf-1c5bec68a87b",
@@ -1829,7 +2306,12 @@
       "file": "photos/lf-1c5bec68a87b.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2025,
+      "hue": 5,
+      "light": 0.704
     },
     {
       "id": "lf-f3f0eed9b659",
@@ -1852,7 +2334,12 @@
       "file": "photos/lf-f3f0eed9b659.webp",
       "section": "objects",
       "series": "Banners 2016",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2025,
+      "hue": 25,
+      "light": 0.699
     },
     {
       "id": "lf-e293c911a2ae",
@@ -1875,7 +2362,12 @@
       "file": "photos/lf-e293c911a2ae.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Hello cabinet 2009"
+      "display_title": "Hello cabinet 2009",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2009,
+      "hue": 15,
+      "light": 0.799
     },
     {
       "id": "lf-898b96df24f8",
@@ -1898,7 +2390,12 @@
       "file": "photos/lf-898b96df24f8.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Octoberfest pizzaandbeer 2006 1"
+      "display_title": "Octoberfest pizzaandbeer 2006 1",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2006,
+      "hue": 5,
+      "light": 0.74
     },
     {
       "id": "lf-44b49d05ca79",
@@ -1921,7 +2418,14 @@
       "file": "photos/lf-44b49d05ca79.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "RoseAndScroll 2005B"
+      "display_title": "RoseAndScroll 2005B",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2005,
+      "hue": 35,
+      "light": 0.843
     },
     {
       "id": "lf-f85a79024d51",
@@ -1944,7 +2448,14 @@
       "file": "photos/lf-f85a79024d51.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Bed Fit for A BoneA"
+      "display_title": "Bed Fit for A BoneA",
+      "medium": "Furniture",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 5,
+      "light": 0.756
     },
     {
       "id": "lf-cad8123deb01",
@@ -1967,7 +2478,14 @@
       "file": "photos/lf-cad8123deb01.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Snowman PLatter"
+      "display_title": "Snowman PLatter",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.85
     },
     {
       "id": "lf-a3c25b7dd6e4",
@@ -1990,7 +2508,12 @@
       "file": "photos/lf-a3c25b7dd6e4.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Tomato Still Life"
+      "display_title": "Tomato Still Life",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.758
     },
     {
       "id": "lf-23d177e19621",
@@ -2013,7 +2536,14 @@
       "file": "photos/lf-23d177e19621.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Two Women at Table"
+      "display_title": "Two Women at Table",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.809
     },
     {
       "id": "lf-ddfd16e081cc",
@@ -2036,7 +2566,12 @@
       "file": "photos/lf-ddfd16e081cc.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "KatherinesRocker 2005"
+      "display_title": "KatherinesRocker 2005",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2005,
+      "hue": 35,
+      "light": 0.872
     },
     {
       "id": "lf-d4e2f05e1c7e",
@@ -2059,7 +2594,12 @@
       "file": "photos/lf-d4e2f05e1c7e.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Green Feathered Hat"
+      "display_title": "Green Feathered Hat",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 15,
+      "light": 0.839
     },
     {
       "id": "lf-e15c54afbf52",
@@ -2082,7 +2622,14 @@
       "file": "photos/lf-e15c54afbf52.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Market Conversation"
+      "display_title": "Market Conversation",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.842
     },
     {
       "id": "lf-37f839cf154e",
@@ -2105,7 +2652,14 @@
       "file": "photos/lf-37f839cf154e.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Woman Weightlifting"
+      "display_title": "Woman Weightlifting",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 355,
+      "light": 0.763
     },
     {
       "id": "lf-8afe2a184bf9",
@@ -2127,7 +2681,14 @@
       "file": "photos/lf-8afe2a184bf9.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Rose Garden Chair 2005"
+      "display_title": "Rose Garden Chair 2005",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2005,
+      "hue": 355,
+      "light": 0.91
     },
     {
       "id": "lf-a5f05cce2a18",
@@ -2150,7 +2711,15 @@
       "file": "photos/lf-a5f05cce2a18.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Roses in Leopard Bench"
+      "display_title": "Roses in Leopard Bench",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals",
+        "Animals"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.73
     },
     {
       "id": "lf-6f57be83a10c",
@@ -2173,7 +2742,14 @@
       "file": "photos/lf-6f57be83a10c.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Athlete with Barbell"
+      "display_title": "Athlete with Barbell",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 345,
+      "light": 0.792
     },
     {
       "id": "lf-b81a99535c2b",
@@ -2196,7 +2772,14 @@
       "file": "photos/lf-b81a99535c2b.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Cafe Table Gathering"
+      "display_title": "Cafe Table Gathering",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 195,
+      "light": 0.767
     },
     {
       "id": "lf-c74913822344",
@@ -2219,7 +2802,12 @@
       "file": "photos/lf-c74913822344.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Murals",
+      "subjects": [],
+      "year": 2024,
+      "hue": 205,
+      "light": 0.565
     },
     {
       "id": "lf-0212dbf27262",
@@ -2242,7 +2830,14 @@
       "file": "photos/lf-0212dbf27262.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Rose Garden Chest 2006A"
+      "display_title": "Rose Garden Chest 2006A",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2006,
+      "hue": 45,
+      "light": 0.873
     },
     {
       "id": "lf-a0df34830e4c",
@@ -2264,7 +2859,14 @@
       "file": "photos/lf-a0df34830e4c.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Lisa Frost Garden Bench"
+      "display_title": "Lisa Frost Garden Bench",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.891
     },
     {
       "id": "lf-c37128bcb36b",
@@ -2287,7 +2889,14 @@
       "file": "photos/lf-c37128bcb36b.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Pizza Friday pizzaamici Chicago 2026A"
+      "display_title": "Pizza Friday pizzaamici Chicago 2026A",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 355,
+      "light": 0.889
     },
     {
       "id": "lf-7603a6c423f6",
@@ -2310,7 +2919,12 @@
       "file": "photos/lf-7603a6c423f6.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Pizza Table Gathering"
+      "display_title": "Pizza Table Gathering",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.764
     },
     {
       "id": "lf-24d2a75514e0",
@@ -2333,7 +2947,15 @@
       "file": "photos/lf-24d2a75514e0.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "Flyfishing Mural2026"
+      "display_title": "Flyfishing Mural2026",
+      "medium": "Murals",
+      "subjects": [
+        "Animals",
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 45,
+      "light": 0.717
     },
     {
       "id": "lf-ae0d936adce3",
@@ -2355,7 +2977,14 @@
       "file": "photos/lf-ae0d936adce3.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Thanksgiving Platter"
+      "display_title": "Thanksgiving Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.899
     },
     {
       "id": "lf-64934710ae81",
@@ -2378,7 +3007,15 @@
       "file": "photos/lf-64934710ae81.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Swans on Colorful Lake"
+      "display_title": "Swans on Colorful Lake",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals",
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 195,
+      "light": 0.823
     },
     {
       "id": "lf-19c22f120585",
@@ -2401,7 +3038,12 @@
       "file": "photos/lf-19c22f120585.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "The Orchard Armoire 2005A"
+      "display_title": "The Orchard Armoire 2005A",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2005,
+      "hue": 45,
+      "light": 0.803
     },
     {
       "id": "lf-f83c162c26d9",
@@ -2423,7 +3065,14 @@
       "file": "photos/lf-f83c162c26d9.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Garden Wirting Desk 2007A"
+      "display_title": "Garden Wirting Desk 2007A",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2007,
+      "hue": 25,
+      "light": 0.934
     },
     {
       "id": "lf-c230d28b1d02",
@@ -2446,7 +3095,14 @@
       "file": "photos/lf-c230d28b1d02.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Coral Flowers Blue Vase"
+      "display_title": "Coral Flowers Blue Vase",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2026,
+      "hue": 215,
+      "light": 0.805
     },
     {
       "id": "lf-cf80c6d88b25",
@@ -2468,7 +3124,12 @@
       "file": "photos/lf-cf80c6d88b25.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Crimson Whimsy Pitcher"
+      "display_title": "Crimson Whimsy Pitcher",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 15,
+      "light": 0.848
     },
     {
       "id": "lf-90e186dd8317",
@@ -2491,7 +3152,14 @@
       "file": "photos/lf-90e186dd8317.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Christmas Cookie Parade"
+      "display_title": "Christmas Cookie Parade",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.835
     },
     {
       "id": "lf-e4b2fc9ea9d7",
@@ -2514,7 +3182,14 @@
       "file": "photos/lf-e4b2fc9ea9d7.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Cyclists in Rolling Hills"
+      "display_title": "Cyclists in Rolling Hills",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2026,
+      "hue": 45,
+      "light": 0.751
     },
     {
       "id": "lf-894f8f1fa271",
@@ -2537,7 +3212,14 @@
       "file": "photos/lf-894f8f1fa271.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Garden Writing Desk Top 2007"
+      "display_title": "Garden Writing Desk Top 2007",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2007,
+      "hue": 355,
+      "light": 0.723
     },
     {
       "id": "lf-e3ecb63679a5",
@@ -2559,7 +3241,14 @@
       "file": "photos/lf-e3ecb63679a5.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Petal Party table and chairs"
+      "display_title": "Petal Party table and chairs",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 65,
+      "light": 0.934
     },
     {
       "id": "lf-f6263aa193a1",
@@ -2582,7 +3271,12 @@
       "file": "photos/lf-f6263aa193a1.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Little Farmer TableSet 2022"
+      "display_title": "Little Farmer TableSet 2022",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2022,
+      "hue": 355,
+      "light": 0.869
     },
     {
       "id": "lf-3c5b019997d2",
@@ -2605,7 +3299,15 @@
       "file": "photos/lf-3c5b019997d2.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Angel Dog and Believe Sign"
+      "display_title": "Angel Dog and Believe Sign",
+      "medium": "Paintings",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": 2026,
+      "hue": 215,
+      "light": 0.785
     },
     {
       "id": "lf-9c6b21d199a4",
@@ -2628,7 +3330,14 @@
       "file": "photos/lf-9c6b21d199a4.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Weightlifter with Dumbbells"
+      "display_title": "Weightlifter with Dumbbells",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.834
     },
     {
       "id": "lf-0a6d80fd400a",
@@ -2651,7 +3360,12 @@
       "file": "photos/lf-0a6d80fd400a.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Frosty Family Serving Tray"
+      "display_title": "Frosty Family Serving Tray",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 5,
+      "light": 0.895
     },
     {
       "id": "lf-4d7adc7e2958",
@@ -2674,7 +3388,16 @@
       "file": "photos/lf-4d7adc7e2958.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Woman Dog and Christmas Tree"
+      "display_title": "Woman Dog and Christmas Tree",
+      "medium": "Paintings",
+      "subjects": [
+        "Holidays",
+        "Portraits",
+        "Animals"
+      ],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.853
     },
     {
       "id": "lf-72c82e81a26e",
@@ -2697,7 +3420,12 @@
       "file": "photos/lf-72c82e81a26e.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 205,
+      "light": 0.719
     },
     {
       "id": "lf-d6f84bf3f978",
@@ -2720,7 +3448,12 @@
       "file": "photos/lf-d6f84bf3f978.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 5,
+      "light": 0.707
     },
     {
       "id": "lf-249586c1b924",
@@ -2743,7 +3476,12 @@
       "file": "photos/lf-249586c1b924.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Candy Treats Painted Platter"
+      "display_title": "Candy Treats Painted Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.873
     },
     {
       "id": "lf-9da25abd8fb6",
@@ -2765,7 +3503,12 @@
       "file": "photos/lf-9da25abd8fb6.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "ButterlyKisses ToddlerChair 2006A"
+      "display_title": "ButterlyKisses ToddlerChair 2006A",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2006,
+      "hue": 45,
+      "light": 0.851
     },
     {
       "id": "lf-e8d4f4164c7d",
@@ -2788,7 +3531,12 @@
       "file": "photos/lf-e8d4f4164c7d.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "The Painted Orchard Sideboard 2005A"
+      "display_title": "The Painted Orchard Sideboard 2005A",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 2005,
+      "hue": 35,
+      "light": 0.791
     },
     {
       "id": "lf-23bc96cbd450",
@@ -2811,7 +3559,14 @@
       "file": "photos/lf-23bc96cbd450.webp",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "WildflowerRhapsody Coffeetable 2006"
+      "display_title": "WildflowerRhapsody Coffeetable 2006",
+      "medium": "Furniture",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2006,
+      "hue": 45,
+      "light": 0.776
     },
     {
       "id": "lf-b1471b39e60f",
@@ -2834,7 +3589,14 @@
       "file": "photos/lf-b1471b39e60f.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Glossy Zebra Striped Heart Dish"
+      "display_title": "Glossy Zebra Striped Heart Dish",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.904
     },
     {
       "id": "lf-3062a25dc75c",
@@ -2857,7 +3619,12 @@
       "file": "photos/lf-3062a25dc75c.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 225,
+      "light": 0.692
     },
     {
       "id": "lf-b4ee9622f353",
@@ -2880,7 +3647,12 @@
       "file": "photos/lf-b4ee9622f353.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 205,
+      "light": 0.753
     },
     {
       "id": "lf-f3b0ef745eb3",
@@ -2903,7 +3675,12 @@
       "file": "photos/lf-f3b0ef745eb3.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2026,
+      "hue": 35,
+      "light": 0.734
     },
     {
       "id": "lf-90420a459780",
@@ -2926,7 +3703,12 @@
       "file": "photos/lf-90420a459780.webp",
       "section": "paintings",
       "series": "Narrative Gouache 2026",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2025,
+      "hue": 5,
+      "light": 0.68
     },
     {
       "id": "lf-a2d6dc09ddd1",
@@ -2949,7 +3731,14 @@
       "file": "photos/lf-a2d6dc09ddd1.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Hand Painted Rose Swirl Ceramic Vase 2"
+      "display_title": "Hand Painted Rose Swirl Ceramic Vase 2",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.852
     },
     {
       "id": "lf-f96cc841ea9d",
@@ -2972,7 +3761,14 @@
       "file": "photos/lf-f96cc841ea9d.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "The Push Mile16a"
+      "display_title": "The Push Mile16a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 85,
+      "light": 0.719
     },
     {
       "id": "lf-c00114e3e0d2",
@@ -2995,7 +3791,14 @@
       "file": "photos/lf-c00114e3e0d2.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Pimms Cup Mile8a"
+      "display_title": "Pimms Cup Mile8a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.766
     },
     {
       "id": "lf-934d861f0e78",
@@ -3018,7 +3821,14 @@
       "file": "photos/lf-934d861f0e78.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Lacing Up Mile5a"
+      "display_title": "Lacing Up Mile5a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 195,
+      "light": 0.703
     },
     {
       "id": "lf-d7191df14646",
@@ -3041,7 +3851,14 @@
       "file": "photos/lf-d7191df14646.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Point Two Mile.2a"
+      "display_title": "Point Two Mile.2a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.92
     },
     {
       "id": "lf-318346711c17",
@@ -3063,7 +3880,14 @@
       "file": "photos/lf-318346711c17.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Vitamin C Mile14a"
+      "display_title": "Vitamin C Mile14a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 175,
+      "light": 0.723
     },
     {
       "id": "lf-4b8272ecf428",
@@ -3086,7 +3910,14 @@
       "file": "photos/lf-4b8272ecf428.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Tea for Two Mile4a"
+      "display_title": "Tea for Two Mile4a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.803
     },
     {
       "id": "lf-16ad8741a1f9",
@@ -3109,7 +3940,14 @@
       "file": "photos/lf-16ad8741a1f9.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Fuel Up Mile18 26.2a"
+      "display_title": "Fuel Up Mile18 26.2a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.843
     },
     {
       "id": "lf-2537b360c2de",
@@ -3132,7 +3970,15 @@
       "file": "photos/lf-2537b360c2de.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Gummy Bears Mile 22a"
+      "display_title": "Gummy Bears Mile 22a",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals",
+        "Places"
+      ],
+      "year": null,
+      "hue": 15,
+      "light": 0.752
     },
     {
       "id": "lf-546b2e46dab6",
@@ -3155,7 +4001,15 @@
       "file": "photos/lf-546b2e46dab6.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "English Roses Mile2a"
+      "display_title": "English Roses Mile2a",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals",
+        "Places"
+      ],
+      "year": null,
+      "hue": 5,
+      "light": 0.745
     },
     {
       "id": "lf-5e056628be62",
@@ -3178,7 +4032,14 @@
       "file": "photos/lf-5e056628be62.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "London Tower Mile12a"
+      "display_title": "London Tower Mile12a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.762
     },
     {
       "id": "lf-8c54cbd06643",
@@ -3200,7 +4061,15 @@
       "file": "photos/lf-8c54cbd06643.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "White Lilies Mile10a"
+      "display_title": "White Lilies Mile10a",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals",
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.719
     },
     {
       "id": "lf-a6a52f5b0d80",
@@ -3223,7 +4092,14 @@
       "file": "photos/lf-a6a52f5b0d80.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "The First Mile Mile1a"
+      "display_title": "The First Mile Mile1a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.731
     },
     {
       "id": "lf-7d5b95195eb1",
@@ -3246,7 +4122,14 @@
       "file": "photos/lf-7d5b95195eb1.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Tower Bridge Mile 21a"
+      "display_title": "Tower Bridge Mile 21a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.78
     },
     {
       "id": "lf-977326d65624",
@@ -3269,7 +4152,14 @@
       "file": "photos/lf-977326d65624.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "The Long Road Mile20a"
+      "display_title": "The Long Road Mile20a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.713
     },
     {
       "id": "lf-d3a38072fd1a",
@@ -3292,7 +4182,14 @@
       "file": "photos/lf-d3a38072fd1a.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Double Decker Mile24a"
+      "display_title": "Double Decker Mile24a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 5,
+      "light": 0.737
     },
     {
       "id": "lf-6f944a08e14e",
@@ -3315,7 +4212,14 @@
       "file": "photos/lf-6f944a08e14e.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "London Calling Mile3a"
+      "display_title": "London Calling Mile3a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.75
     },
     {
       "id": "lf-51cd53c53bd9",
@@ -3338,7 +4242,14 @@
       "file": "photos/lf-51cd53c53bd9.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Study in Green Mile11a"
+      "display_title": "Study in Green Mile11a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 75,
+      "light": 0.833
     },
     {
       "id": "lf-a245b23b8a32",
@@ -3361,7 +4272,14 @@
       "file": "photos/lf-a245b23b8a32.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "The Mental Mile Mile17a"
+      "display_title": "The Mental Mile Mile17a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.736
     },
     {
       "id": "lf-433b79875a0b",
@@ -3384,7 +4302,14 @@
       "file": "photos/lf-433b79875a0b.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Your Song London Mile7a"
+      "display_title": "Your Song London Mile7a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.69
     },
     {
       "id": "lf-95e4a44e0e8d",
@@ -3407,7 +4332,14 @@
       "file": "photos/lf-95e4a44e0e8d.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Tower of London Mile 25a"
+      "display_title": "Tower of London Mile 25a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.689
     },
     {
       "id": "lf-85ac83d686a5",
@@ -3430,7 +4362,14 @@
       "file": "photos/lf-85ac83d686a5.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Street of London Mile15a"
+      "display_title": "Street of London Mile15a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.601
     },
     {
       "id": "lf-aa13e061a4f9",
@@ -3453,7 +4392,14 @@
       "file": "photos/lf-aa13e061a4f9.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Buckingham Palace Mile26a"
+      "display_title": "Buckingham Palace Mile26a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 185,
+      "light": 0.759
     },
     {
       "id": "lf-b4419c9011d2",
@@ -3476,7 +4422,14 @@
       "file": "photos/lf-b4419c9011d2.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Hydration Station Mile19a"
+      "display_title": "Hydration Station Mile19a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.702
     },
     {
       "id": "lf-e96479fb79eb",
@@ -3499,7 +4452,14 @@
       "file": "photos/lf-e96479fb79eb.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Runners Breakfast Mile13a"
+      "display_title": "Runners Breakfast Mile13a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.785
     },
     {
       "id": "lf-9a8d73978205",
@@ -3522,7 +4482,14 @@
       "file": "photos/lf-9a8d73978205.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Scotch and Cherries Mile9a"
+      "display_title": "Scotch and Cherries Mile9a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 195,
+      "light": 0.701
     },
     {
       "id": "lf-bbda9461aab4",
@@ -3545,7 +4512,14 @@
       "file": "photos/lf-bbda9461aab4.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Strawberries and Cream Mile6a"
+      "display_title": "Strawberries and Cream Mile6a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 195,
+      "light": 0.837
     },
     {
       "id": "lf-efd0196fa786",
@@ -3568,7 +4542,14 @@
       "file": "photos/lf-efd0196fa786.webp",
       "section": "practice",
       "series": "26.2 Marathon Painting Challenge",
-      "display_title": "Let the crowd carry you Mile23a"
+      "display_title": "Let the crowd carry you Mile23a",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.781
     },
     {
       "id": "lf-f7edb6e11918",
@@ -3591,7 +4572,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Nicole"
+      "display_title": "Nicole",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.69
     },
     {
       "id": "lf-023cf868e72f",
@@ -3614,7 +4602,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Sicily"
+      "display_title": "Sicily",
+      "medium": "Sketches",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.527
     },
     {
       "id": "lf-2e5db338827e",
@@ -3637,7 +4632,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 205,
+      "light": 0.51
     },
     {
       "id": "lf-9100a8586eee",
@@ -3659,7 +4659,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Bourdain"
+      "display_title": "Bourdain",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.937
     },
     {
       "id": "lf-a76fa8077be7",
@@ -3682,7 +4689,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Jury Duty"
+      "display_title": "Jury Duty",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.641
     },
     {
       "id": "lf-5f46000e3304",
@@ -3705,7 +4717,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "MacMiller"
+      "display_title": "MacMiller",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.75
     },
     {
       "id": "lf-59da2e9e4988",
@@ -3727,7 +4746,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "At the DMV"
+      "display_title": "At the DMV",
+      "medium": "Sketches",
+      "subjects": [
+        "Places"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.848
     },
     {
       "id": "lf-b4c8a185adcb",
@@ -3749,7 +4775,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Kate Spade"
+      "display_title": "Kate Spade",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.799
     },
     {
       "id": "lf-83dc5d84ad12",
@@ -3772,7 +4805,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Maddie baby"
+      "display_title": "Maddie baby",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.688
     },
     {
       "id": "lf-a7b0bc55c479",
@@ -3795,7 +4835,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Dad and Mom"
+      "display_title": "Dad and Mom",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.459
     },
     {
       "id": "lf-8a80adb35bc2",
@@ -3818,7 +4865,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Be Good Jack"
+      "display_title": "Be Good Jack",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.694
     },
     {
       "id": "lf-9a4ab26b753e",
@@ -3841,7 +4893,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Figure Study"
+      "display_title": "Figure Study",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.779
     },
     {
       "id": "lf-9cabf7f5f1e4",
@@ -3864,7 +4923,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Tinas Friend"
+      "display_title": "Tinas Friend",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.709
     },
     {
       "id": "lf-6f3e53cb04fd",
@@ -3887,7 +4953,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Women Artists"
+      "display_title": "Women Artists",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 65,
+      "light": 0.718
     },
     {
       "id": "lf-0875c4c0d55c",
@@ -3910,7 +4983,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Gone too soon"
+      "display_title": "Gone too soon",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.821
     },
     {
       "id": "lf-6eebf9c01fa3",
@@ -3933,7 +5011,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Figure Study2"
+      "display_title": "Figure Study2",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.907
     },
     {
       "id": "lf-a060f1735116",
@@ -3955,7 +5040,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Figure Study3"
+      "display_title": "Figure Study3",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.838
     },
     {
       "id": "lf-5bf4c3bb20a9",
@@ -3978,7 +5070,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Slipping away"
+      "display_title": "Slipping away",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.592
     },
     {
       "id": "lf-04328d219b90",
@@ -4000,7 +5097,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "LIbbie and Mom"
+      "display_title": "LIbbie and Mom",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 195,
+      "light": 0.875
     },
     {
       "id": "lf-f8d0377491b2",
@@ -4023,7 +5127,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Maddies Friend"
+      "display_title": "Maddies Friend",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.554
     },
     {
       "id": "lf-f9e72eed2d9a",
@@ -4045,7 +5156,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Figure Study 4"
+      "display_title": "Figure Study 4",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.887
     },
     {
       "id": "lf-a9ecd3fe0fbf",
@@ -4068,7 +5186,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Working it out"
+      "display_title": "Working it out",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 325,
+      "light": 0.572
     },
     {
       "id": "lf-c14c6c4fb96f",
@@ -4091,7 +5214,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Art leadership"
+      "display_title": "Art leadership",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 355,
+      "light": 0.566
     },
     {
       "id": "lf-6649f06aa150",
@@ -4114,7 +5242,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "Lincoln 2019"
+      "display_title": "Lincoln 2019",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2019,
+      "hue": null,
+      "light": 0.612
     },
     {
       "id": "lf-dc430ebfcccc",
@@ -4137,7 +5272,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "For the Symphony"
+      "display_title": "For the Symphony",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.664
     },
     {
       "id": "lf-e15940511f8b",
@@ -4160,7 +5300,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "I will carry you"
+      "display_title": "I will carry you",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.689
     },
     {
       "id": "lf-42cde5b425b3",
@@ -4183,7 +5328,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "G.Washington.Ipad"
+      "display_title": "G.Washington.Ipad",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.722
     },
     {
       "id": "lf-a04f8f125009",
@@ -4206,7 +5358,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Future Plant Lover"
+      "display_title": "Future Plant Lover",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 65,
+      "light": 0.56
     },
     {
       "id": "lf-149566a95b32",
@@ -4229,7 +5386,15 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "My friend in Sicily"
+      "display_title": "My friend in Sicily",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits",
+        "Places"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.467
     },
     {
       "id": "lf-bf8241426216",
@@ -4252,7 +5417,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Spot One 30x30 2019"
+      "display_title": "Spot One 30x30 2019",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2019,
+      "hue": 5,
+      "light": 0.802
     },
     {
       "id": "lf-94bf7aef3717",
@@ -4275,7 +5445,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Aldeen All day 30x30"
+      "display_title": "Aldeen All day 30x30",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.797
     },
     {
       "id": "lf-7677b12da769",
@@ -4298,7 +5473,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Queen Rockie and Jack"
+      "display_title": "Queen Rockie and Jack",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 205,
+      "light": 0.722
     },
     {
       "id": "lf-9ba50440a766",
@@ -4321,7 +5501,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers For Her 2014B"
+      "display_title": "Flowers For Her 2014B",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 35,
+      "light": 0.852
     },
     {
       "id": "lf-d60bc07f59fa",
@@ -4344,7 +5531,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for Her 2014C"
+      "display_title": "Flowers for Her 2014C",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 35,
+      "light": 0.821
     },
     {
       "id": "lf-1e0ac2037f1c",
@@ -4367,7 +5561,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for her 2014D"
+      "display_title": "Flowers for her 2014D",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 55,
+      "light": 0.773
     },
     {
       "id": "lf-8aa2beed4900",
@@ -4390,7 +5591,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for Her 2014E"
+      "display_title": "Flowers for Her 2014E",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 35,
+      "light": 0.77
     },
     {
       "id": "lf-f61e9aae7ffb",
@@ -4413,7 +5621,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for her 2014F"
+      "display_title": "Flowers for her 2014F",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 15,
+      "light": 0.79
     },
     {
       "id": "lf-315cae5218f2",
@@ -4436,7 +5651,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for Her 2014F"
+      "display_title": "Flowers for Her 2014F",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 205,
+      "light": 0.721
     },
     {
       "id": "lf-87ae3f407f26",
@@ -4459,7 +5681,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Flowers for Her 2014G"
+      "display_title": "Flowers for Her 2014G",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2014,
+      "hue": 25,
+      "light": 0.811
     },
     {
       "id": "lf-62225b90d16b",
@@ -4482,7 +5711,14 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Facial structure Study"
+      "display_title": "Facial structure Study",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.583
     },
     {
       "id": "lf-297065729126",
@@ -4504,7 +5740,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Passenger Seat Oil 2015"
+      "display_title": "Passenger Seat Oil 2015",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2015,
+      "hue": null,
+      "light": 0.87
     },
     {
       "id": "lf-cb4dc1445db3",
@@ -4527,7 +5768,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Joan McHugh Book concept"
+      "display_title": "Joan McHugh Book concept",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.678
     },
     {
       "id": "lf-358a726211b4",
@@ -4549,7 +5795,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Between Tides 24x36 2021"
+      "display_title": "Between Tides 24x36 2021",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2021,
+      "hue": 185,
+      "light": 0.808
     },
     {
       "id": "lf-36888085380f",
@@ -4572,7 +5825,15 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "Tuxedo Cat Birthday Portrait"
+      "display_title": "Tuxedo Cat Birthday Portrait",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits",
+        "Animals"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.674
     },
     {
       "id": "lf-718709ac6519",
@@ -4595,7 +5856,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "The Grand Harvest 48x72 2020A"
+      "display_title": "The Grand Harvest 48x72 2020A",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2020,
+      "hue": 35,
+      "light": 0.712
     },
     {
       "id": "lf-325590ab8bc8",
@@ -4618,7 +5886,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "THree Blooms, One Rhythm 2001"
+      "display_title": "THree Blooms, One Rhythm 2001",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2001,
+      "hue": 45,
+      "light": 0.744
     },
     {
       "id": "lf-830a6ce4099c",
@@ -4640,7 +5915,12 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Frenchy ChairA"
+      "display_title": "Frenchy ChairA",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.912
     },
     {
       "id": "lf-867681a216ba",
@@ -4663,7 +5943,12 @@
       "format": "image",
       "section": "practice",
       "series": "Morning Sketches",
-      "display_title": "My Time Morning Mug and Notes"
+      "display_title": "My Time Morning Mug and Notes",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.778
     },
     {
       "id": "lf-8de27198a1ee",
@@ -4686,7 +5971,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Weird Surreal Dream as theater"
+      "display_title": "Weird Surreal Dream as theater",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.592
     },
     {
       "id": "lf-fae412a8ebf9",
@@ -4709,7 +5999,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Where Stillness Moves Oil 2020"
+      "display_title": "Where Stillness Moves Oil 2020",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2020,
+      "hue": 65,
+      "light": 0.738
     },
     {
       "id": "lf-f65053d4d13d",
@@ -4731,7 +6026,14 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Maddies RockerA"
+      "display_title": "Maddies RockerA",
+      "medium": "Furniture",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.892
     },
     {
       "id": "lf-937b365f4e03",
@@ -4754,7 +6056,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Heart Platter"
+      "display_title": "Heart Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.806
     },
     {
       "id": "lf-0dac2e420310",
@@ -4777,7 +6084,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Topsy Turvy"
+      "display_title": "Topsy Turvy",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 85,
+      "light": 0.74
     },
     {
       "id": "lf-b573d81124b9",
@@ -4800,7 +6112,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Barba Three"
+      "display_title": "Barba Three",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 25,
+      "light": 0.713
     },
     {
       "id": "lf-2e7b93952f92",
@@ -4823,7 +6140,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Beef A Roo Mug"
+      "display_title": "Beef A Roo Mug",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 215,
+      "light": 0.826
     },
     {
       "id": "lf-39a140cad255",
@@ -4846,7 +6168,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Hold On 2011"
+      "display_title": "Hold On 2011",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2011,
+      "hue": 45,
+      "light": 0.813
     },
     {
       "id": "lf-ccb9ea4171ec",
@@ -4869,7 +6196,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Three Girls with Dreams OIl 2021."
+      "display_title": "Three Girls with Dreams OIl 2021.",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2021,
+      "hue": 195,
+      "light": 0.787
     },
     {
       "id": "lf-2af1e13a39b6",
@@ -4891,7 +6225,14 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Rooster Toddler Chair"
+      "display_title": "Rooster Toddler Chair",
+      "medium": "Furniture",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.859
     },
     {
       "id": "lf-f1363163a3ea",
@@ -4914,7 +6255,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Pumpkin Platter"
+      "display_title": "Pumpkin Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.825
     },
     {
       "id": "lf-815193bcc74f",
@@ -4936,7 +6284,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Frosty Dip SetA"
+      "display_title": "Frosty Dip SetA",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 355,
+      "light": 0.9
     },
     {
       "id": "lf-930d236e458b",
@@ -4959,7 +6312,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Untitled"
+      "display_title": "Untitled",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 75,
+      "light": 0.699
     },
     {
       "id": "lf-13164510be08",
@@ -4981,7 +6339,14 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Boy Banner"
+      "display_title": "Boy Banner",
+      "medium": "Children's decor",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.838
     },
     {
       "id": "lf-5b0ff5d3c540",
@@ -5004,7 +6369,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Frosty Swirl Mug"
+      "display_title": "Frosty Swirl Mug",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 275,
+      "light": 0.82
     },
     {
       "id": "lf-4c30bdf0dc87",
@@ -5027,7 +6397,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Ties that bind"
+      "display_title": "Ties that bind",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.603
     },
     {
       "id": "lf-b30cd50ac4c7",
@@ -5050,7 +6425,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Libbie sipping"
+      "display_title": "Libbie sipping",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.842
     },
     {
       "id": "lf-bfffac855ad2",
@@ -5072,7 +6454,14 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Girl Banner"
+      "display_title": "Girl Banner",
+      "medium": "Children's decor",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 345,
+      "light": 0.878
     },
     {
       "id": "lf-1cfa4eb9ef50",
@@ -5094,7 +6483,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Happy Hour Dishes"
+      "display_title": "Happy Hour Dishes",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 185,
+      "light": 0.863
     },
     {
       "id": "lf-c12720712df2",
@@ -5116,7 +6510,12 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Gold Pedal Party SetA"
+      "display_title": "Gold Pedal Party SetA",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.936
     },
     {
       "id": "lf-41a582751974",
@@ -5139,7 +6538,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Fresh Air 40x30"
+      "display_title": "Fresh Air 40x30",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 45,
+      "light": 0.662
     },
     {
       "id": "lf-544c879c2dd4",
@@ -5162,7 +6566,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Hail Holy Queen"
+      "display_title": "Hail Holy Queen",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 205,
+      "light": 0.82
     },
     {
       "id": "lf-8a9eefd07b73",
@@ -5185,7 +6594,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Batik HighSchool"
+      "display_title": "Batik HighSchool",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 25,
+      "light": 0.549
     },
     {
       "id": "lf-77417cd80ac7",
@@ -5206,7 +6620,14 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Frog Hop IIIA"
+      "display_title": "Frog Hop IIIA",
+      "medium": "Children's decor",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.943
     },
     {
       "id": "lf-b7102d606e0a",
@@ -5229,7 +6650,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Frosty Ceramic Mug"
+      "display_title": "Frosty Ceramic Mug",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 65,
+      "light": 0.794
     },
     {
       "id": "lf-780a7fc63e88",
@@ -5252,7 +6678,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Rose Garden Platter"
+      "display_title": "Rose Garden Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 345,
+      "light": 0.856
     },
     {
       "id": "lf-55ad82c2ffb9",
@@ -5275,7 +6708,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Candy dish HalloweenA"
+      "display_title": "Candy dish HalloweenA",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 15,
+      "light": 0.938
     },
     {
       "id": "lf-6827a1f51549",
@@ -5298,7 +6738,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Pencil.HighSchool"
+      "display_title": "Pencil.HighSchool",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": null,
+      "light": 0.651
     },
     {
       "id": "lf-5eca55df27a1",
@@ -5321,7 +6766,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Madonna and Child"
+      "display_title": "Madonna and Child",
+      "medium": "Paintings",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2010,
+      "hue": 35,
+      "light": 0.766
     },
     {
       "id": "lf-ce4070f4a848",
@@ -5344,7 +6796,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Pear Triptych 2003"
+      "display_title": "Pear Triptych 2003",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2003,
+      "hue": 45,
+      "light": 0.713
     },
     {
       "id": "lf-6218110c0787",
@@ -5367,7 +6824,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "The JOY between us"
+      "display_title": "The JOY between us",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.713
     },
     {
       "id": "lf-df86da98bd15",
@@ -5389,7 +6853,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Princess Castle"
+      "display_title": "Princess Castle",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.905
     },
     {
       "id": "lf-c3194c73f12a",
@@ -5412,7 +6881,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Geddes 18x24 2007"
+      "display_title": "Geddes 18x24 2007",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2007,
+      "hue": 45,
+      "light": 0.778
     },
     {
       "id": "lf-155f0cd19d90",
@@ -5434,7 +6908,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Once Upon a Time"
+      "display_title": "Once Upon a Time",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.87
     },
     {
       "id": "lf-56206810d767",
@@ -5456,7 +6935,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Design Study College"
+      "display_title": "Design Study College",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": null,
+      "light": 0.854
     },
     {
       "id": "lf-d303a0f2e154",
@@ -5479,7 +6963,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "The Art Of Listening"
+      "display_title": "The Art Of Listening",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 35,
+      "light": 0.667
     },
     {
       "id": "lf-57ea270ac01b",
@@ -5502,7 +6991,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Chorus of Grace 2003"
+      "display_title": "Chorus of Grace 2003",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2003,
+      "hue": 5,
+      "light": 0.688
     },
     {
       "id": "lf-660e6d820a89",
@@ -5525,7 +7019,14 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Butterfly Andrea"
+      "display_title": "Butterfly Andrea",
+      "medium": "Children's decor",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.795
     },
     {
       "id": "lf-dc4c09c11d13",
@@ -5548,7 +7049,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "FrostyHeart Platter 14\""
+      "display_title": "FrostyHeart Platter 14\"",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 5,
+      "light": 0.761
     },
     {
       "id": "lf-cbac25a89fe3",
@@ -5571,7 +7077,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "GraphicWashHighSchool"
+      "display_title": "GraphicWashHighSchool",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": null,
+      "light": 0.607
     },
     {
       "id": "lf-de626394c06a",
@@ -5592,7 +7103,12 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "Birthday Cake Toddler ChairA"
+      "display_title": "Birthday Cake Toddler ChairA",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.956
     },
     {
       "id": "lf-34f0b7830f83",
@@ -5615,7 +7131,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Self Potrait Hope 8x10"
+      "display_title": "Self Potrait Hope 8x10",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 25,
+      "light": 0.572
     },
     {
       "id": "lf-16392d010a4f",
@@ -5638,7 +7161,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Love in full view 1998"
+      "display_title": "Love in full view 1998",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 1998,
+      "hue": 345,
+      "light": 0.585
     },
     {
       "id": "lf-baaeb5b9ff90",
@@ -5661,7 +7189,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Shoemaker 12 Paintings"
+      "display_title": "Shoemaker 12 Paintings",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 45,
+      "light": 0.771
     },
     {
       "id": "lf-1a183e3cb864",
@@ -5684,7 +7217,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Already Becoming 1996A"
+      "display_title": "Already Becoming 1996A",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 1996,
+      "hue": 25,
+      "light": 0.745
     },
     {
       "id": "lf-e28448c41c46",
@@ -5707,7 +7245,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Cupcake Puffy White"
+      "display_title": "Cupcake Puffy White",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.794
     },
     {
       "id": "lf-96be74191130",
@@ -5730,7 +7273,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Roses Large Dramatic Bowl"
+      "display_title": "Roses Large Dramatic Bowl",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.883
     },
     {
       "id": "lf-d4f116e0bf18",
@@ -5752,7 +7302,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Pedal and Scroll Urn 10\"A"
+      "display_title": "Pedal and Scroll Urn 10\"A",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.86
     },
     {
       "id": "lf-27868452259f",
@@ -5775,7 +7330,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Frosty Pumpkin Platter14\""
+      "display_title": "Frosty Pumpkin Platter14\"",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.719
     },
     {
       "id": "lf-22733a10d03e",
@@ -5798,7 +7360,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Gesture Drawing College"
+      "display_title": "Gesture Drawing College",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": null,
+      "light": 0.701
     },
     {
       "id": "lf-307038a9f7c6",
@@ -5821,7 +7388,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Self Portrait I see you"
+      "display_title": "Self Portrait I see you",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 215,
+      "light": 0.676
     },
     {
       "id": "lf-5940219e695c",
@@ -5844,7 +7418,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "The Little Bird Told Me"
+      "display_title": "The Little Bird Told Me",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals"
+      ],
+      "year": 2010,
+      "hue": 5,
+      "light": 0.768
     },
     {
       "id": "lf-25ed353e5f10",
@@ -5867,7 +7448,14 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Dream Lion"
+      "display_title": "Dream Lion",
+      "medium": "Children's decor",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.745
     },
     {
       "id": "lf-305af93582d4",
@@ -5890,7 +7478,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Spotted a Cardinal Today"
+      "display_title": "Spotted a Cardinal Today",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals"
+      ],
+      "year": 2010,
+      "hue": 335,
+      "light": 0.838
     },
     {
       "id": "lf-20eaacf46dea",
@@ -5913,7 +7508,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Teaching in the 90s A"
+      "display_title": "Teaching in the 90s A",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 215,
+      "light": 0.88
     },
     {
       "id": "lf-bbfc1b12e898",
@@ -5936,7 +7536,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Cheerful Hand Painted Bowls"
+      "display_title": "Cheerful Hand Painted Bowls",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.94
     },
     {
       "id": "lf-6381e4a24f69",
@@ -5957,7 +7562,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Princess Banner Blonde"
+      "display_title": "Princess Banner Blonde",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.907
     },
     {
       "id": "lf-8fd8d1e49c4f",
@@ -5980,7 +7590,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Cupcake Puffy Monogram"
+      "display_title": "Cupcake Puffy Monogram",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.842
     },
     {
       "id": "lf-084624deda33",
@@ -6003,7 +7618,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Pencil Drawing High school"
+      "display_title": "Pencil Drawing High school",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": null,
+      "light": 0.634
     },
     {
       "id": "lf-4022b4f2e457",
@@ -6026,7 +7646,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "My first oil painting 1991"
+      "display_title": "My first oil painting 1991",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 1991,
+      "hue": 35,
+      "light": 0.761
     },
     {
       "id": "lf-343ac246496c",
@@ -6049,7 +7674,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Garden In Full Swing 40x30"
+      "display_title": "Garden In Full Swing 40x30",
+      "medium": "Paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2010,
+      "hue": 55,
+      "light": 0.686
     },
     {
       "id": "lf-4a655fc53e69",
@@ -6072,7 +7704,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Sofias Wonderful WorldB"
+      "display_title": "Sofias Wonderful WorldB",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 185,
+      "light": 0.728
     },
     {
       "id": "lf-e5b74d80e55a",
@@ -6095,7 +7732,14 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Cookies for Santa Plate and Mug"
+      "display_title": "Cookies for Santa Plate and Mug",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 55,
+      "light": 0.825
     },
     {
       "id": "lf-19f0f81bfce6",
@@ -6118,7 +7762,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Create Your World +Bow"
+      "display_title": "Create Your World +Bow",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.835
     },
     {
       "id": "lf-b33f35cdb4cb",
@@ -6140,7 +7789,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Princess Banner Brunette"
+      "display_title": "Princess Banner Brunette",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.88
     },
     {
       "id": "lf-5a1f8073eb85",
@@ -6163,7 +7817,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Self Potrait Surrealism 1988"
+      "display_title": "Self Potrait Surrealism 1988",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 1988,
+      "hue": null,
+      "light": 0.723
     },
     {
       "id": "lf-a2236baa2a3d",
@@ -6186,7 +7847,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Handbuilt College Sculptural Bowl"
+      "display_title": "Handbuilt College Sculptural Bowl",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 205,
+      "light": 0.578
     },
     {
       "id": "lf-544127b5b6e7",
@@ -6209,7 +7875,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Joyful Brothers in Plaid Shirts"
+      "display_title": "Joyful Brothers in Plaid Shirts",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 35,
+      "light": 0.678
     },
     {
       "id": "lf-f21eecd8df4f",
@@ -6232,7 +7905,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Through The Woods ChicagoInstall"
+      "display_title": "Through The Woods ChicagoInstall",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2010,
+      "hue": 345,
+      "light": 0.786
     },
     {
       "id": "lf-0e89321a27a7",
@@ -6255,7 +7935,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Vibrant Folk Art Pitcher Collection"
+      "display_title": "Vibrant Folk Art Pitcher Collection",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.874
     },
     {
       "id": "lf-5a9f84b50027",
@@ -6278,7 +7963,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Before there was Jack 40x30 2003"
+      "display_title": "Before there was Jack 40x30 2003",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2003,
+      "hue": 55,
+      "light": 0.692
     },
     {
       "id": "lf-5cb0e659e133",
@@ -6301,7 +7991,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Just Between Us Acrylic on Canvas"
+      "display_title": "Just Between Us Acrylic on Canvas",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.692
     },
     {
       "id": "lf-33408d18f2a8",
@@ -6323,7 +8018,12 @@
       "format": "image",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Home Sweet Frosting 2008 30x40"
+      "display_title": "Home Sweet Frosting 2008 30x40",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": 2008,
+      "hue": 345,
+      "light": 0.891
     },
     {
       "id": "lf-98208427f6c7",
@@ -6346,7 +8046,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Silvestri 2012 2012 10 29 at 4.58.03 PM"
+      "display_title": "Silvestri 2012 2012 10 29 at 4.58.03 PM",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": 2012,
+      "hue": 355,
+      "light": 0.769
     },
     {
       "id": "lf-431b6fd15e23",
@@ -6369,7 +8074,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Smiling Mother in Ornate Gold Frame"
+      "display_title": "Smiling Mother in Ornate Gold Frame",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 35,
+      "light": 0.588
     },
     {
       "id": "lf-b2fcaf80d95d",
@@ -6391,7 +8103,12 @@
       "format": "image",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Cheerful Hand Painted Polka Dot Bowls 1"
+      "display_title": "Cheerful Hand Painted Polka Dot Bowls 1",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.928
     },
     {
       "id": "lf-76c1e1911654",
@@ -6414,7 +8131,12 @@
       "format": "image",
       "section": "objects",
       "series": "Painted Furniture",
-      "display_title": "I Heard it through the Grapevine endtable 1996"
+      "display_title": "I Heard it through the Grapevine endtable 1996",
+      "medium": "Furniture",
+      "subjects": [],
+      "year": 1996,
+      "hue": 35,
+      "light": 0.858
     },
     {
       "id": "lf-b9764a90bd62",
@@ -6437,7 +8159,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Joyful Mother Daughter Impasto Portrait"
+      "display_title": "Joyful Mother Daughter Impasto Portrait",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.725
     },
     {
       "id": "lf-2f4ad216229b",
@@ -6460,7 +8189,12 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "A. I drew this in 5th grade. Porche.1983"
+      "display_title": "A. I drew this in 5th grade. Porche.1983",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 1983,
+      "hue": 355,
+      "light": 0.804
     },
     {
       "id": "lf-b1dfa939c266",
@@ -6483,7 +8217,14 @@
       "format": "image",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Acrylic Portrait of Martin Luther King Jr"
+      "display_title": "Acrylic Portrait of Martin Luther King Jr",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2010,
+      "hue": null,
+      "light": 0.584
     },
     {
       "id": "lf-44d9fca2b0db",
@@ -6501,7 +8242,14 @@
       "file": "photos/lf-44d9fca2b0db.webp",
       "section": "objects",
       "series": "Holiday Ornaments",
-      "display_title": "Painted Elf Ornament on Paneled Door"
+      "display_title": "Painted Elf Ornament on Paneled Door",
+      "medium": "Objects",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 75,
+      "light": 0.84
     },
     {
       "id": "lf-e7385b527e7b",
@@ -6519,7 +8267,14 @@
       "file": "photos/lf-e7385b527e7b.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Santa Believe Holiday Banner on White"
+      "display_title": "Santa Believe Holiday Banner on White",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2017,
+      "hue": 355,
+      "light": 0.871
     },
     {
       "id": "lf-5323eab5d807",
@@ -6537,7 +8292,14 @@
       "file": "photos/lf-5323eab5d807.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Red Naughty Banner with Ribbon and Elf"
+      "display_title": "Red Naughty Banner with Ribbon and Elf",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2017,
+      "hue": 5,
+      "light": 0.922
     },
     {
       "id": "lf-668364d831af",
@@ -6555,7 +8317,14 @@
       "file": "photos/lf-668364d831af.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Four Hand-Painted Believe Santa Banners"
+      "display_title": "Four Hand-Painted Believe Santa Banners",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2017,
+      "hue": 35,
+      "light": 0.872
     },
     {
       "id": "lf-b319dbedc8b5",
@@ -6573,7 +8342,14 @@
       "file": "photos/lf-b319dbedc8b5.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Wreath of Loops Lisa Frost"
+      "display_title": "Wreath of Loops Lisa Frost",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2013,
+      "hue": 5,
+      "light": 0.807
     },
     {
       "id": "lf-683ec04b4adc",
@@ -6591,7 +8367,14 @@
       "file": "photos/lf-683ec04b4adc.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Stacked Snowmen Puffy Banner"
+      "display_title": "Stacked Snowmen Puffy Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2013,
+      "hue": 355,
+      "light": 0.834
     },
     {
       "id": "lf-0a5b5382a366",
@@ -6609,7 +8392,12 @@
       "file": "photos/lf-0a5b5382a366.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Love at Frost Sight"
+      "display_title": "Love at Frost Sight",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2013,
+      "hue": 5,
+      "light": 0.855
     },
     {
       "id": "lf-839f1ed59e57",
@@ -6627,7 +8415,14 @@
       "file": "photos/lf-839f1ed59e57.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Lisa Frost Chanukah Banner with Gold Menorah"
+      "display_title": "Lisa Frost Chanukah Banner with Gold Menorah",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2013,
+      "hue": 235,
+      "light": 0.757
     },
     {
       "id": "lf-92d220806767",
@@ -6645,7 +8440,14 @@
       "file": "photos/lf-92d220806767.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Advent LIghts on Tree Banner"
+      "display_title": "Advent LIghts on Tree Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2013,
+      "hue": 95,
+      "light": 0.827
     },
     {
       "id": "lf-e62d963609d8",
@@ -6663,7 +8465,14 @@
       "file": "photos/lf-e62d963609d8.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "draft Santa Stops Here banner"
+      "display_title": "draft Santa Stops Here banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2011,
+      "hue": 5,
+      "light": 0.801
     },
     {
       "id": "lf-9d3abda58fc1",
@@ -6681,7 +8490,14 @@
       "file": "photos/lf-9d3abda58fc1.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Star Christmas Tree Puffy"
+      "display_title": "Star Christmas Tree Puffy",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2011,
+      "hue": 95,
+      "light": 0.846
     },
     {
       "id": "lf-2d8189994cca",
@@ -6699,7 +8515,14 @@
       "file": "photos/lf-2d8189994cca.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Santa Stop here Banner"
+      "display_title": "Santa Stop here Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2011,
+      "hue": 195,
+      "light": 0.867
     },
     {
       "id": "lf-3e8352d0768f",
@@ -6717,7 +8540,15 @@
       "file": "photos/lf-3e8352d0768f.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Reindeer Banner"
+      "display_title": "Reindeer Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": 2011,
+      "hue": 5,
+      "light": 0.84
     },
     {
       "id": "lf-aab6d3f70cf7",
@@ -6735,7 +8566,14 @@
       "file": "photos/lf-aab6d3f70cf7.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Hand-painted Happy Holidays door banner"
+      "display_title": "Hand-painted Happy Holidays door banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2008,
+      "hue": 355,
+      "light": 0.815
     },
     {
       "id": "lf-397c0cc602a8",
@@ -6753,7 +8591,14 @@
       "file": "photos/lf-397c0cc602a8.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Three charming hand-painted snowman ornaments"
+      "display_title": "Three charming hand-painted snowman ornaments",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2006,
+      "hue": 355,
+      "light": 0.918
     },
     {
       "id": "lf-81dcef98f34b",
@@ -6771,7 +8616,14 @@
       "file": "photos/lf-81dcef98f34b.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Snowman Furry Boots"
+      "display_title": "Snowman Furry Boots",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2006,
+      "hue": 355,
+      "light": 0.89
     },
     {
       "id": "lf-500da78efcff",
@@ -6789,7 +8641,15 @@
       "file": "photos/lf-500da78efcff.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "TH Large Turkey Banner"
+      "display_title": "TH Large Turkey Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.899
     },
     {
       "id": "lf-e3b9d269b91c",
@@ -6807,7 +8667,15 @@
       "file": "photos/lf-e3b9d269b91c.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "TH Give Thanks Turkey"
+      "display_title": "TH Give Thanks Turkey",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": null,
+      "hue": 35,
+      "light": 0.908
     },
     {
       "id": "lf-75b31d3fc9f7",
@@ -6825,7 +8693,14 @@
       "file": "photos/lf-75b31d3fc9f7.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "TH  Thanksgiving  Personaized Bannerpng"
+      "display_title": "TH  Thanksgiving  Personaized Bannerpng",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.865
     },
     {
       "id": "lf-ae19ea1e3967",
@@ -6843,7 +8718,14 @@
       "file": "photos/lf-ae19ea1e3967.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Fall Pumpkin Banner"
+      "display_title": "Fall Pumpkin Banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.869
     },
     {
       "id": "lf-562d8dfeb4bd",
@@ -6861,7 +8743,12 @@
       "file": "photos/lf-562d8dfeb4bd.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Nordstrom Anniversary sale 2026"
+      "display_title": "Nordstrom Anniversary sale 2026",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": 2026,
+      "hue": 45,
+      "light": 0.874
     },
     {
       "id": "lf-4b308e786e9d",
@@ -6879,7 +8766,12 @@
       "file": "photos/lf-4b308e786e9d.webp",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "2013 She Loved Life"
+      "display_title": "2013 She Loved Life",
+      "medium": "Children's decor",
+      "subjects": [],
+      "year": 2013,
+      "hue": 255,
+      "light": 0.778
     },
     {
       "id": "lf-69d507f3610b",
@@ -6897,7 +8789,12 @@
       "file": "photos/lf-69d507f3610b.webp",
       "section": "objects",
       "series": "Glassware",
-      "display_title": "Birthday Frostini"
+      "display_title": "Birthday Frostini",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.968
     },
     {
       "id": "lf-0dc5b8049fc1",
@@ -6915,7 +8812,12 @@
       "file": "photos/lf-0dc5b8049fc1.webp",
       "section": "objects",
       "series": "Glassware",
-      "display_title": "Birthday Frostini with Vanilla Scoop-1"
+      "display_title": "Birthday Frostini with Vanilla Scoop-1",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.964
     },
     {
       "id": "lf-be9ff48bec00",
@@ -6933,7 +8835,12 @@
       "file": "photos/lf-be9ff48bec00.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Birthday Frostini"
+      "display_title": "Birthday Frostini",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.968
     },
     {
       "id": "lf-043694691f6b",
@@ -6951,7 +8858,12 @@
       "file": "photos/lf-043694691f6b.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Birthday Frostini with Vanilla Scoop-1"
+      "display_title": "Birthday Frostini with Vanilla Scoop-1",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.964
     },
     {
       "id": "lf-b5e541f08be3",
@@ -6969,7 +8881,12 @@
       "file": "photos/lf-b5e541f08be3.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "TH Gobble Gobble with feathers"
+      "display_title": "TH Gobble Gobble with feathers",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.909
     },
     {
       "id": "lf-c9e0ce6972d0",
@@ -6987,7 +8904,14 @@
       "file": "photos/lf-c9e0ce6972d0.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "TH Give Thanks Bird"
+      "display_title": "TH Give Thanks Bird",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.869
     },
     {
       "id": "lf-6389a49f4cde",
@@ -7005,7 +8929,14 @@
       "file": "photos/lf-6389a49f4cde.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Halloween Jacko 2009"
+      "display_title": "Halloween Jacko 2009",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2009,
+      "hue": 35,
+      "light": 0.871
     },
     {
       "id": "lf-e4b7031d5599",
@@ -7023,7 +8954,14 @@
       "file": "photos/lf-e4b7031d5599.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Halloween banner 2009-4"
+      "display_title": "Halloween banner 2009-4",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2009,
+      "hue": 15,
+      "light": 0.869
     },
     {
       "id": "lf-30349981e6d2",
@@ -7041,7 +8979,15 @@
       "file": "photos/lf-30349981e6d2.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Puffy Santa and reindeer 14 x48"
+      "display_title": "Puffy Santa and reindeer 14 x48",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": 2013,
+      "hue": 355,
+      "light": 0.802
     },
     {
       "id": "lf-a41475ac6948",
@@ -7059,7 +9005,12 @@
       "file": "photos/lf-a41475ac6948.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "experimental Banner concept 2010"
+      "display_title": "experimental Banner concept 2010",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2010,
+      "hue": 185,
+      "light": 0.776
     },
     {
       "id": "lf-37b61ff9c386",
@@ -7077,7 +9028,14 @@
       "file": "photos/lf-37b61ff9c386.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Lisa Frost holiday stocking and wreath banner"
+      "display_title": "Lisa Frost holiday stocking and wreath banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2010,
+      "hue": 5,
+      "light": 0.808
     },
     {
       "id": "lf-070b47dd04f5",
@@ -7095,7 +9053,14 @@
       "file": "photos/lf-070b47dd04f5.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Ho Ho Ho Santa Banner Detail"
+      "display_title": "Ho Ho Ho Santa Banner Detail",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2010,
+      "hue": 5,
+      "light": 0.706
     },
     {
       "id": "lf-849f36264c61",
@@ -7113,7 +9078,14 @@
       "file": "photos/lf-849f36264c61.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Burgundy Merry Christmas 3DPoinsettia"
+      "display_title": "Burgundy Merry Christmas 3DPoinsettia",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2010,
+      "hue": 355,
+      "light": 0.868
     },
     {
       "id": "lf-aa2573589a22",
@@ -7131,7 +9103,14 @@
       "file": "photos/lf-aa2573589a22.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Holiday Table Runner and Poinsettia Stocking"
+      "display_title": "Holiday Table Runner and Poinsettia Stocking",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2009,
+      "hue": 35,
+      "light": 0.831
     },
     {
       "id": "lf-2a7dc6fc1111",
@@ -7149,7 +9128,14 @@
       "file": "photos/lf-2a7dc6fc1111.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Green Dot SMALL Stocking Ornament"
+      "display_title": "Green Dot SMALL Stocking Ornament",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2008,
+      "hue": 75,
+      "light": 0.841
     },
     {
       "id": "lf-cef8a0b4d013",
@@ -7167,7 +9153,14 @@
       "file": "photos/lf-cef8a0b4d013.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Green Dot MANTLE Stocking"
+      "display_title": "Green Dot MANTLE Stocking",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2008,
+      "hue": 355,
+      "light": 0.817
     },
     {
       "id": "lf-d9c573b39d30",
@@ -7185,7 +9178,14 @@
       "file": "photos/lf-d9c573b39d30.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Green Dot LARGE Christmas Stocking"
+      "display_title": "Green Dot LARGE Christmas Stocking",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2008,
+      "hue": 85,
+      "light": 0.849
     },
     {
       "id": "lf-f96204b3c957",
@@ -7203,7 +9203,12 @@
       "file": "photos/lf-f96204b3c957.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Welcome Banner 2007"
+      "display_title": "Welcome Banner 2007",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2007,
+      "hue": 5,
+      "light": 0.88
     },
     {
       "id": "lf-5cc84093ab8d",
@@ -7221,7 +9226,14 @@
       "file": "photos/lf-5cc84093ab8d.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Two Nativity banners with golden fringe"
+      "display_title": "Two Nativity banners with golden fringe",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 35,
+      "light": 0.866
     },
     {
       "id": "lf-65df83a34c28",
@@ -7239,7 +9251,14 @@
       "file": "photos/lf-65df83a34c28.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Two Advent banners with golden fringe"
+      "display_title": "Two Advent banners with golden fringe",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 35,
+      "light": 0.811
     },
     {
       "id": "lf-2d851663f177",
@@ -7257,7 +9276,14 @@
       "file": "photos/lf-2d851663f177.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Snowman 2007"
+      "display_title": "Snowman 2007",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 355,
+      "light": 0.923
     },
     {
       "id": "lf-32a7cb5f6b4c",
@@ -7275,7 +9301,14 @@
       "file": "photos/lf-32a7cb5f6b4c.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Snowman with jewel colors 2007"
+      "display_title": "Snowman with jewel colors 2007",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 355,
+      "light": 0.764
     },
     {
       "id": "lf-0311ec436038",
@@ -7293,7 +9326,14 @@
       "file": "photos/lf-0311ec436038.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Snow Girls Banners 2007"
+      "display_title": "Snow Girls Banners 2007",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2007,
+      "hue": 345,
+      "light": 0.91
     },
     {
       "id": "lf-e62f9e911273",
@@ -7311,7 +9351,14 @@
       "file": "photos/lf-e62f9e911273.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Hanukkah menorah banner"
+      "display_title": "Hanukkah menorah banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 205,
+      "light": 0.924
     },
     {
       "id": "lf-620eeb81cfca",
@@ -7329,7 +9376,15 @@
       "file": "photos/lf-620eeb81cfca.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Glittery penguin holiday banner"
+      "display_title": "Glittery penguin holiday banner",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Animals"
+      ],
+      "year": 2007,
+      "hue": 5,
+      "light": 0.838
     },
     {
       "id": "lf-353d08534633",
@@ -7347,7 +9402,14 @@
       "file": "photos/lf-353d08534633.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Santa Profile 2008"
+      "display_title": "Santa Profile 2008",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2008,
+      "hue": 355,
+      "light": 0.843
     },
     {
       "id": "lf-9813da8c949e",
@@ -7365,7 +9427,12 @@
       "file": "photos/lf-9813da8c949e.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Tshirt Artwork 2018"
+      "display_title": "Tshirt Artwork 2018",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": null,
+      "light": 0.556
     },
     {
       "id": "lf-3d95cd985a96",
@@ -7383,7 +9450,12 @@
       "file": "photos/lf-3d95cd985a96.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Promotional Poster 2018"
+      "display_title": "Promotional Poster 2018",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 205,
+      "light": 0.752
     },
     {
       "id": "lf-17df8c61a12e",
@@ -7401,7 +9473,12 @@
       "file": "photos/lf-17df8c61a12e.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Mug 2018"
+      "display_title": "Mug 2018",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 215,
+      "light": 0.839
     },
     {
       "id": "lf-34db49f523c0",
@@ -7419,7 +9496,12 @@
       "file": "photos/lf-34db49f523c0.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Calendar Cover"
+      "display_title": "Calendar Cover",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 195,
+      "light": 0.767
     },
     {
       "id": "lf-7d9a0c2ebcff",
@@ -7437,7 +9519,12 @@
       "file": "photos/lf-7d9a0c2ebcff.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Calendar 7July"
+      "display_title": "Calendar 7July",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 225,
+      "light": 0.648
     },
     {
       "id": "lf-1688db466713",
@@ -7455,7 +9542,12 @@
       "file": "photos/lf-1688db466713.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Calendar 12December"
+      "display_title": "Calendar 12December",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 225,
+      "light": 0.647
     },
     {
       "id": "lf-aba9e1ad67f0",
@@ -7473,7 +9565,12 @@
       "file": "photos/lf-aba9e1ad67f0.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Calendar 11November"
+      "display_title": "Calendar 11November",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 15,
+      "light": 0.606
     },
     {
       "id": "lf-d3d2e8f6b29f",
@@ -7491,7 +9588,15 @@
       "file": "photos/lf-d3d2e8f6b29f.webp",
       "section": "objects",
       "series": "Pillows",
-      "display_title": "Libbie Christmas Letter-to-Santa Pillowcase"
+      "display_title": "Libbie Christmas Letter-to-Santa Pillowcase",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays",
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 5,
+      "light": 0.869
     },
     {
       "id": "lf-569d0ff87527",
@@ -7509,7 +9614,12 @@
       "file": "photos/lf-569d0ff87527.webp",
       "section": "objects",
       "series": "Pillows",
-      "display_title": "2012  Heart Pillow 12 x19"
+      "display_title": "2012  Heart Pillow 12 x19",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2012,
+      "hue": 5,
+      "light": 0.874
     },
     {
       "id": "lf-533b1b3cbb76",
@@ -7527,7 +9637,12 @@
       "file": "photos/lf-533b1b3cbb76.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "sunnyclouds-8x10"
+      "display_title": "sunnyclouds-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 335,
+      "light": 0.784
     },
     {
       "id": "lf-3f5ad60aed8b",
@@ -7545,7 +9660,12 @@
       "file": "photos/lf-3f5ad60aed8b.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "soccerskills-8x10"
+      "display_title": "soccerskills-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.65
     },
     {
       "id": "lf-41f1778d8b88",
@@ -7563,7 +9683,12 @@
       "file": "photos/lf-41f1778d8b88.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "shiba-8x10"
+      "display_title": "shiba-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.626
     },
     {
       "id": "lf-222f852fb61e",
@@ -7581,7 +9706,12 @@
       "file": "photos/lf-222f852fb61e.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "runner-8x10"
+      "display_title": "runner-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.739
     },
     {
       "id": "lf-663e49be4837",
@@ -7599,7 +9729,12 @@
       "file": "photos/lf-663e49be4837.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "neverdoubt-8x10"
+      "display_title": "neverdoubt-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.724
     },
     {
       "id": "lf-fadbaa2e2c68",
@@ -7617,7 +9752,12 @@
       "file": "photos/lf-fadbaa2e2c68.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "looking-for-8x10"
+      "display_title": "looking-for-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.697
     },
     {
       "id": "lf-f532cc0fb391",
@@ -7635,7 +9775,14 @@
       "file": "photos/lf-f532cc0fb391.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "jellyfish-8x10"
+      "display_title": "jellyfish-8x10",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 55,
+      "light": 0.767
     },
     {
       "id": "lf-b4e6d7971105",
@@ -7653,7 +9800,12 @@
       "file": "photos/lf-b4e6d7971105.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "intuition-8x10"
+      "display_title": "intuition-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 355,
+      "light": 0.687
     },
     {
       "id": "lf-994fe5c14352",
@@ -7671,7 +9823,12 @@
       "file": "photos/lf-994fe5c14352.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "happy-8x10"
+      "display_title": "happy-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.747
     },
     {
       "id": "lf-d8646df168e9",
@@ -7689,7 +9846,14 @@
       "file": "photos/lf-d8646df168e9.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "early-bird-8x10"
+      "display_title": "early-bird-8x10",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.681
     },
     {
       "id": "lf-14f3516da8d8",
@@ -7707,7 +9871,12 @@
       "file": "photos/lf-14f3516da8d8.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "bepresent-8x10-2"
+      "display_title": "bepresent-8x10-2",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.661
     },
     {
       "id": "lf-220c848f40de",
@@ -7725,7 +9894,14 @@
       "file": "photos/lf-220c848f40de.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "animals-8x10"
+      "display_title": "animals-8x10",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.744
     },
     {
       "id": "lf-90782a4dc8aa",
@@ -7743,7 +9919,14 @@
       "file": "photos/lf-90782a4dc8aa.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Pope-Francis-8x10-Watermark"
+      "display_title": "Pope-Francis-8x10-Watermark",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 45,
+      "light": 0.802
     },
     {
       "id": "lf-9a0a31116353",
@@ -7761,7 +9944,12 @@
       "file": "photos/lf-9a0a31116353.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "HotAirBalloons-8x10"
+      "display_title": "HotAirBalloons-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 215,
+      "light": 0.66
     },
     {
       "id": "lf-22e56eec6f2f",
@@ -7779,7 +9967,14 @@
       "file": "photos/lf-22e56eec6f2f.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Callialilies-8x10"
+      "display_title": "Callialilies-8x10",
+      "medium": "Sketches",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 355,
+      "light": 0.732
     },
     {
       "id": "lf-fccd8a9eeaaa",
@@ -7797,7 +9992,14 @@
       "file": "photos/lf-fccd8a9eeaaa.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Butterfly-8x10"
+      "display_title": "Butterfly-8x10",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.716
     },
     {
       "id": "lf-8fcdbdcd4f53",
@@ -7815,7 +10017,12 @@
       "file": "photos/lf-8fcdbdcd4f53.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "BlessThem-8x10"
+      "display_title": "BlessThem-8x10",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 225,
+      "light": 0.723
     },
     {
       "id": "lf-b23b8360b349",
@@ -7833,7 +10040,12 @@
       "file": "photos/lf-b23b8360b349.webp",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Boylan Art"
+      "display_title": "Boylan Art",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 5,
+      "light": 0.503
     },
     {
       "id": "lf-7db55cdb3534",
@@ -7851,7 +10063,12 @@
       "file": "photos/lf-7db55cdb3534.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Be Kind"
+      "display_title": "Be Kind",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2014,
+      "hue": null,
+      "light": 0.849
     },
     {
       "id": "lf-7348d08bfb67",
@@ -7869,7 +10086,12 @@
       "file": "photos/lf-7348d08bfb67.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Stargazer Banner"
+      "display_title": "Stargazer Banner",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2022,
+      "hue": 55,
+      "light": 0.939
     },
     {
       "id": "lf-951dfde0fc6a",
@@ -7887,7 +10109,12 @@
       "file": "photos/lf-951dfde0fc6a.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Birthday Banner"
+      "display_title": "Birthday Banner",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2022,
+      "hue": 35,
+      "light": 0.957
     },
     {
       "id": "lf-b0a05feb794d",
@@ -7905,7 +10132,12 @@
       "file": "photos/lf-b0a05feb794d.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Puffy Heart Pink Swirls"
+      "display_title": "Puffy Heart Pink Swirls",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2021,
+      "hue": 335,
+      "light": 0.909
     },
     {
       "id": "lf-139067d0e0f4",
@@ -7923,7 +10155,12 @@
       "file": "photos/lf-139067d0e0f4.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Frosty Family 18x12.5"
+      "display_title": "Frosty Family 18x12.5",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2015,
+      "hue": 185,
+      "light": 0.92
     },
     {
       "id": "lf-1f2bf3b8c5cd",
@@ -7941,7 +10178,14 @@
       "file": "photos/lf-1f2bf3b8c5cd.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Christmas Tree Banner with Red Ribbon"
+      "display_title": "Christmas Tree Banner with Red Ribbon",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2007,
+      "hue": 5,
+      "light": 0.835
     },
     {
       "id": "lf-1527d049bde8",
@@ -7959,7 +10203,12 @@
       "file": "photos/lf-1527d049bde8.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Gift Card 2018"
+      "display_title": "Gift Card 2018",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 195,
+      "light": 0.744
     },
     {
       "id": "lf-b252084fd135",
@@ -7977,7 +10226,12 @@
       "file": "photos/lf-b252084fd135.webp",
       "section": "objects",
       "series": "Beef-A-Roo 2018",
-      "display_title": "Calendar 8 August"
+      "display_title": "Calendar 8 August",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2018,
+      "hue": 15,
+      "light": 0.721
     },
     {
       "id": "lf-1c5dd31afd23",
@@ -7995,7 +10249,14 @@
       "file": "photos/lf-1c5dd31afd23.webp",
       "section": "objects",
       "series": "Pillows",
-      "display_title": "Snowman Pillow on White Studio Backdrop"
+      "display_title": "Snowman Pillow on White Studio Backdrop",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.821
     },
     {
       "id": "lf-1e7b3dd2010e",
@@ -8013,7 +10274,14 @@
       "file": "photos/lf-1e7b3dd2010e.webp",
       "section": "objects",
       "series": "Pillows",
-      "display_title": "2012  Flower Pillow 13\"square"
+      "display_title": "2012  Flower Pillow 13\"square",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2012,
+      "hue": 45,
+      "light": 0.877
     },
     {
       "id": "lf-3577fd69771e",
@@ -8031,7 +10299,12 @@
       "file": "photos/lf-3577fd69771e.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Winter Fun"
+      "display_title": "Winter Fun",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 215,
+      "light": 0.719
     },
     {
       "id": "lf-b721e82c218f",
@@ -8049,7 +10322,12 @@
       "file": "photos/lf-b721e82c218f.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Pre Game development"
+      "display_title": "Pre Game development",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 225,
+      "light": 0.817
     },
     {
       "id": "lf-7fa4a75f81b8",
@@ -8067,7 +10345,12 @@
       "file": "photos/lf-7fa4a75f81b8.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Pray Sketch in Marker"
+      "display_title": "Pray Sketch in Marker",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.673
     },
     {
       "id": "lf-18ec7d6e2d35",
@@ -8085,7 +10368,14 @@
       "file": "photos/lf-18ec7d6e2d35.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Jack and Ski Bunny Ipad"
+      "display_title": "Jack and Ski Bunny Ipad",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 175,
+      "light": 0.853
     },
     {
       "id": "lf-e051283e5f66",
@@ -8103,7 +10393,12 @@
       "file": "photos/lf-e051283e5f66.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Hope"
+      "display_title": "Hope",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.908
     },
     {
       "id": "lf-497abb4da671",
@@ -8121,7 +10416,14 @@
       "file": "photos/lf-497abb4da671.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Floral Sketch"
+      "display_title": "Floral Sketch",
+      "medium": "Sketches",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": null,
+      "light": 0.83
     },
     {
       "id": "lf-2e0eaba28153",
@@ -8139,7 +10441,12 @@
       "file": "photos/lf-2e0eaba28153.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "California Wild Fires 2025 Sketchbook Archive"
+      "display_title": "California Wild Fires 2025 Sketchbook Archive",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": 2025,
+      "hue": 35,
+      "light": 0.713
     },
     {
       "id": "lf-a13fc32355f8",
@@ -8157,7 +10464,12 @@
       "file": "photos/lf-a13fc32355f8.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Austin Texas Sketch"
+      "display_title": "Austin Texas Sketch",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": null,
+      "light": 0.801
     },
     {
       "id": "lf-7568712f8726",
@@ -8175,7 +10487,12 @@
       "file": "photos/lf-7568712f8726.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "Always Pray Sketch"
+      "display_title": "Always Pray Sketch",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": null,
+      "hue": 55,
+      "light": 0.823
     },
     {
       "id": "lf-10d7e51be0d2",
@@ -8193,7 +10510,14 @@
       "file": "photos/lf-10d7e51be0d2.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "A Tribute to a Woman"
+      "display_title": "A Tribute to a Woman",
+      "medium": "Sketches",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.813
     },
     {
       "id": "lf-854d611a9084",
@@ -8211,7 +10535,14 @@
       "file": "photos/lf-854d611a9084.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "A Frosty Grasshopper"
+      "display_title": "A Frosty Grasshopper",
+      "medium": "Sketches",
+      "subjects": [
+        "Animals"
+      ],
+      "year": null,
+      "hue": 215,
+      "light": 0.774
     },
     {
       "id": "lf-19005cb01c97",
@@ -8229,7 +10560,12 @@
       "file": "photos/lf-19005cb01c97.webp",
       "section": "practice",
       "series": "Sketches",
-      "display_title": "2025 Aperol Spritz"
+      "display_title": "2025 Aperol Spritz",
+      "medium": "Sketches",
+      "subjects": [],
+      "year": 2025,
+      "hue": 15,
+      "light": 0.772
     },
     {
       "id": "lf-ea6514d3fc06",
@@ -8247,7 +10583,14 @@
       "file": "photos/lf-ea6514d3fc06.webp",
       "section": "objects",
       "series": "Little Frosty Art and Decor for Children",
-      "display_title": "Plush  Frostyland Holiday Parade"
+      "display_title": "Plush  Frostyland Holiday Parade",
+      "medium": "Children's decor",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": null,
+      "hue": 5,
+      "light": 0.863
     },
     {
       "id": "lf-6dcd50970ff1",
@@ -8265,7 +10608,14 @@
       "file": "photos/lf-6dcd50970ff1.webp",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "Lincoln Portrait  From Sketch to Finish"
+      "display_title": "Lincoln Portrait  From Sketch to Finish",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.648
     },
     {
       "id": "lf-574e041e09c3",
@@ -8283,7 +10633,14 @@
       "file": "photos/lf-574e041e09c3.webp",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "Expressive blue Abraham Lincoln portrait-1"
+      "display_title": "Expressive blue Abraham Lincoln portrait-1",
+      "medium": "Paintings",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": null,
+      "hue": 205,
+      "light": 0.752
     },
     {
       "id": "lf-b942eb5ded19",
@@ -8301,7 +10658,12 @@
       "file": "photos/lf-b942eb5ded19.webp",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "2023B 30x30"
+      "display_title": "2023B 30x30",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2023,
+      "hue": 35,
+      "light": 0.817
     },
     {
       "id": "lf-3e9d54430f2e",
@@ -8319,7 +10681,12 @@
       "file": "photos/lf-3e9d54430f2e.webp",
       "section": "paintings",
       "series": "Lincoln Paintings",
-      "display_title": "2023A"
+      "display_title": "2023A",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2023,
+      "hue": 45,
+      "light": 0.823
     },
     {
       "id": "lf-f5a57367fdde",
@@ -8337,7 +10704,14 @@
       "file": "photos/lf-f5a57367fdde.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Colorado I-70 Otherside 2024"
+      "display_title": "Colorado I-70 Otherside 2024",
+      "medium": "Paintings",
+      "subjects": [
+        "Places"
+      ],
+      "year": 2024,
+      "hue": 215,
+      "light": 0.89
     },
     {
       "id": "lf-658b8c386a57",
@@ -8355,7 +10729,14 @@
       "file": "photos/lf-658b8c386a57.webp",
       "section": "paintings",
       "series": "Large Paintings",
-      "display_title": "Birds of flame 48 x72 2016"
+      "display_title": "Birds of flame 48 x72 2016",
+      "medium": "Paintings",
+      "subjects": [
+        "Animals"
+      ],
+      "year": 2016,
+      "hue": 55,
+      "light": 0.777
     },
     {
       "id": "lf-ee3718fcc3b8",
@@ -8373,7 +10754,14 @@
       "file": "photos/lf-ee3718fcc3b8.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Turquoise Flower Burst Serving Tray-9"
+      "display_title": "Turquoise Flower Burst Serving Tray-9",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 345,
+      "light": 0.893
     },
     {
       "id": "lf-f72913947e22",
@@ -8391,7 +10779,12 @@
       "file": "photos/lf-f72913947e22.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Lisa Frost striped wire plate stands-2"
+      "display_title": "Lisa Frost striped wire plate stands-2",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 355,
+      "light": 0.94
     },
     {
       "id": "lf-6ebf2a7ce847",
@@ -8409,7 +10802,14 @@
       "file": "photos/lf-6ebf2a7ce847.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Lisa Frost Flower Burst Plates-5"
+      "display_title": "Lisa Frost Flower Burst Plates-5",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": null,
+      "hue": 25,
+      "light": 0.905
     },
     {
       "id": "lf-1646cf589898",
@@ -8427,7 +10827,12 @@
       "file": "photos/lf-1646cf589898.webp",
       "section": "objects",
       "series": "Hand-Painted Ceramics",
-      "display_title": "Family Platter"
+      "display_title": "Family Platter",
+      "medium": "Ceramics & glass",
+      "subjects": [],
+      "year": null,
+      "hue": 65,
+      "light": 0.824
     },
     {
       "id": "lf-5b01baca31a7",
@@ -8445,7 +10850,14 @@
       "file": "photos/lf-5b01baca31a7.webp",
       "section": "objects",
       "series": "Glassware",
-      "display_title": "2012 Colorful swirl and flower wine glasses 16.91 oz."
+      "display_title": "2012 Colorful swirl and flower wine glasses 16.91 oz.",
+      "medium": "Ceramics & glass",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2012,
+      "hue": 345,
+      "light": 0.918
     },
     {
       "id": "lf-382f5301886d",
@@ -8463,7 +10875,12 @@
       "file": "photos/lf-382f5301886d.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2013 FrostyLandPoster002s-4"
+      "display_title": "2013 FrostyLandPoster002s-4",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2013,
+      "hue": 295,
+      "light": 0.824
     },
     {
       "id": "lf-ea6838bbe3da",
@@ -8481,7 +10898,12 @@
       "file": "photos/lf-ea6838bbe3da.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2013 Frosty Land 2013 archival poster"
+      "display_title": "2013 Frosty Land 2013 archival poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2013,
+      "hue": 345,
+      "light": 0.812
     },
     {
       "id": "lf-288c529097bc",
@@ -8499,7 +10921,12 @@
       "file": "photos/lf-288c529097bc.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2012 FrostyPoster2012verB2lr-1"
+      "display_title": "2012 FrostyPoster2012verB2lr-1",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2012,
+      "hue": 355,
+      "light": 0.713
     },
     {
       "id": "lf-91b36809817d",
@@ -8517,7 +10944,12 @@
       "file": "photos/lf-91b36809817d.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2012 FrostyPoster2012AsmallBLANK (1)"
+      "display_title": "2012 FrostyPoster2012AsmallBLANK (1)",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2012,
+      "hue": 355,
+      "light": 0.749
     },
     {
       "id": "lf-47510224b66b",
@@ -8535,7 +10967,14 @@
       "file": "photos/lf-47510224b66b.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2012 Frost-and-Friends-2012"
+      "display_title": "2012 Frost-and-Friends-2012",
+      "medium": "Posters & products",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2012,
+      "hue": 5,
+      "light": 0.762
     },
     {
       "id": "lf-b7fff8a0d24c",
@@ -8553,7 +10992,12 @@
       "file": "photos/lf-b7fff8a0d24c.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2011 FrostPoster2011small-1-1"
+      "display_title": "2011 FrostPoster2011small-1-1",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2011,
+      "hue": 215,
+      "light": 0.597
     },
     {
       "id": "lf-98f13df12d02",
@@ -8571,7 +11015,12 @@
       "file": "photos/lf-98f13df12d02.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2010 FrostyPoster2010Blr-1"
+      "display_title": "2010 FrostyPoster2010Blr-1",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2010,
+      "hue": 75,
+      "light": 0.813
     },
     {
       "id": "lf-d80998e662a2",
@@ -8589,7 +11038,12 @@
       "file": "photos/lf-d80998e662a2.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2010 Framed Poster"
+      "display_title": "2010 Framed Poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2010,
+      "hue": 15,
+      "light": 0.724
     },
     {
       "id": "lf-7c9b5d61377b",
@@ -8607,7 +11061,12 @@
       "file": "photos/lf-7c9b5d61377b.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2009 FF Poster"
+      "display_title": "2009 FF Poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2009,
+      "hue": 5,
+      "light": 0.701
     },
     {
       "id": "lf-068450952b69",
@@ -8625,7 +11084,12 @@
       "file": "photos/lf-068450952b69.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2008 FF Poster"
+      "display_title": "2008 FF Poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2008,
+      "hue": 75,
+      "light": 0.82
     },
     {
       "id": "lf-f0494b7bd4e5",
@@ -8643,7 +11107,12 @@
       "file": "photos/lf-f0494b7bd4e5.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2008 FF Poster"
+      "display_title": "2008 FF Poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2008,
+      "hue": 75,
+      "light": 0.696
     },
     {
       "id": "lf-faab24c64ac0",
@@ -8661,7 +11130,12 @@
       "file": "photos/lf-faab24c64ac0.webp",
       "section": "objects",
       "series": "Frost & Friends Posters",
-      "display_title": "2007 FF Poster"
+      "display_title": "2007 FF Poster",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2007,
+      "hue": 75,
+      "light": 0.607
     },
     {
       "id": "lf-0b4c3248101b",
@@ -8679,7 +11153,12 @@
       "file": "photos/lf-0b4c3248101b.webp",
       "section": "objects",
       "series": "Murals",
-      "display_title": "OSF Painting 07 003"
+      "display_title": "OSF Painting 07 003",
+      "medium": "Murals",
+      "subjects": [],
+      "year": null,
+      "hue": 45,
+      "light": 0.63
     },
     {
       "id": "lf-3199fa629670",
@@ -8697,7 +11176,12 @@
       "file": "photos/lf-3199fa629670.webp",
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
-      "display_title": "Under the Table"
+      "display_title": "Under the Table",
+      "medium": "Paintings",
+      "subjects": [],
+      "year": 2010,
+      "hue": 5,
+      "light": 0.742
     },
     {
       "id": "lf-220dba2087f0",
@@ -8715,7 +11199,12 @@
       "file": "photos/lf-220dba2087f0.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Three Handmade Birthday Hats on White"
+      "display_title": "Three Handmade Birthday Hats on White",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 75,
+      "light": 0.96
     },
     {
       "id": "lf-7190e2b66d77",
@@ -8733,7 +11222,12 @@
       "file": "photos/lf-7190e2b66d77.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Lisa Frost birthday cake apron"
+      "display_title": "Lisa Frost birthday cake apron",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 25,
+      "light": 0.91
     },
     {
       "id": "lf-a353df92e6d4",
@@ -8751,7 +11245,12 @@
       "file": "photos/lf-a353df92e6d4.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Lisa Frost PARTY pennant banner-6"
+      "display_title": "Lisa Frost PARTY pennant banner-6",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.897
     },
     {
       "id": "lf-5a174da06cfd",
@@ -8769,7 +11268,12 @@
       "file": "photos/lf-5a174da06cfd.webp",
       "section": "objects",
       "series": "Birthday Celebration",
-      "display_title": "Happy Birthday Ice Cream Cone Banner-1"
+      "display_title": "Happy Birthday Ice Cream Cone Banner-1",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 35,
+      "light": 0.964
     },
     {
       "id": "lf-cc138a9e67d7",
@@ -8787,7 +11291,12 @@
       "file": "photos/lf-cc138a9e67d7.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Trust Your Voice"
+      "display_title": "Trust Your Voice",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2014,
+      "hue": 25,
+      "light": 0.857
     },
     {
       "id": "lf-640d696655df",
@@ -8805,7 +11314,12 @@
       "file": "photos/lf-640d696655df.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Stay Strong"
+      "display_title": "Stay Strong",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2014,
+      "hue": 65,
+      "light": 0.847
     },
     {
       "id": "lf-859176d2575e",
@@ -8823,7 +11337,12 @@
       "file": "photos/lf-859176d2575e.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Give Love"
+      "display_title": "Give Love",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2014,
+      "hue": 345,
+      "light": 0.87
     },
     {
       "id": "lf-1e5c1e5f6b88",
@@ -8841,7 +11360,14 @@
       "file": "photos/lf-1e5c1e5f6b88.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Baby Moon Banner A"
+      "display_title": "Baby Moon Banner A",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Portraits"
+      ],
+      "year": 2022,
+      "hue": null,
+      "light": 0.961
     },
     {
       "id": "lf-5d9c9122e8a6",
@@ -8859,7 +11385,12 @@
       "file": "photos/lf-5d9c9122e8a6.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Puffy Heart Patrotic"
+      "display_title": "Puffy Heart Patrotic",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2021,
+      "hue": 215,
+      "light": 0.897
     },
     {
       "id": "lf-ceb30bdfb5c5",
@@ -8877,7 +11408,15 @@
       "file": "photos/lf-ceb30bdfb5c5.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Frosty Girl Cardinal BannerB-1"
+      "display_title": "Frosty Girl Cardinal BannerB-1",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Portraits",
+        "Animals"
+      ],
+      "year": 2021,
+      "hue": 355,
+      "light": 0.797
     },
     {
       "id": "lf-1f2094096fb5",
@@ -8895,7 +11434,12 @@
       "file": "photos/lf-1f2094096fb5.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Welcome Heart 25 x 22"
+      "display_title": "Welcome Heart 25 x 22",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2015,
+      "hue": 355,
+      "light": 0.83
     },
     {
       "id": "lf-1ccb986b9182",
@@ -8913,7 +11457,14 @@
       "file": "photos/lf-1ccb986b9182.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Merry Christmas Banner 28x20"
+      "display_title": "Merry Christmas Banner 28x20",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2015,
+      "hue": 5,
+      "light": 0.911
     },
     {
       "id": "lf-b2176237dc69",
@@ -8931,7 +11482,12 @@
       "file": "photos/lf-b2176237dc69.webp",
       "section": "objects",
       "series": "Banners",
-      "display_title": "Burlap Fall Banner 22x35"
+      "display_title": "Burlap Fall Banner 22x35",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2015,
+      "hue": 25,
+      "light": 0.883
     },
     {
       "id": "lf-843ab7f7d5fe",
@@ -8949,7 +11505,181 @@
       "file": "photos/lf-843ab7f7d5fe.webp",
       "section": "objects",
       "series": "3D Works",
-      "display_title": "Handcrafted Birthday Hats in Studio White"
+      "display_title": "Handcrafted Birthday Hats in Studio White",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.921
+    },
+    {
+      "id": "lf-63349ec95520",
+      "title": "Frost and Friends POSTER Art / 2011 frostPoster2011FIN2sm",
+      "width": 1050,
+      "height": 702,
+      "collections": [
+        "Frost and Friends POSTER Art"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Frost and Friends POSTER Art/2011_frostPoster2011FIN2sm.jpg",
+      "drive_id": "1d13YSEELqD7CK9b8UFhvunVeOivyQjUY",
+      "format": "image",
+      "file": "photos/lf-63349ec95520.webp",
+      "section": "objects",
+      "series": "Frost & Friends Posters",
+      "display_title": "2011 frostPoster2011FIN2sm",
+      "medium": "Posters & products",
+      "subjects": [],
+      "year": 2011,
+      "hue": 225,
+      "light": 0.756
+    },
+    {
+      "id": "lf-934ef5df460b",
+      "title": "Birthday Celebration / Handcrafted Birthday Hats in Studio White",
+      "width": 1050,
+      "height": 848,
+      "collections": [
+        "Birthday Celebration"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Birthday Celebration/Handcrafted Birthday Hats in Studio White.png",
+      "drive_id": "1rmt1kuQCzb1pJG11LetCSWmKmKAoMSrm",
+      "format": "image",
+      "file": "photos/lf-934ef5df460b.webp",
+      "section": "objects",
+      "series": "Birthday Celebration",
+      "display_title": "Handcrafted Birthday Hats in Studio White",
+      "medium": "Objects",
+      "subjects": [],
+      "year": null,
+      "hue": 345,
+      "light": 0.921
+    },
+    {
+      "id": "lf-c493a112a819",
+      "title": "Banners_2022 / Puffy Hearts Shamrocks B",
+      "width": 1050,
+      "height": 700,
+      "collections": [
+        "Banners_2022"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2022/Puffy Hearts Shamrocks_B.jpg",
+      "drive_id": "1oRHDOJpbW22GI22VhkwA6ktZf7qQkxvv",
+      "format": "image",
+      "file": "photos/lf-c493a112a819.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Puffy Hearts Shamrocks B",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2022,
+      "hue": 45,
+      "light": 0.774
+    },
+    {
+      "id": "lf-aa52f1ebac3d",
+      "title": "Banners_2021 / Sunflower on Aqua A",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2021"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2021/Sunflower on Aqua_A.jpg",
+      "drive_id": "1eHzcx3PRr18E_MqIXSlzlMFQe0WeTCdV",
+      "format": "image",
+      "file": "photos/lf-aa52f1ebac3d.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Sunflower on Aqua A",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Florals"
+      ],
+      "year": 2021,
+      "hue": 45,
+      "light": 0.905
+    },
+    {
+      "id": "lf-6b73faafb996",
+      "title": "Banners_2021 / Puffy Christmas Stocking Detail",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2021"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2021/Puffy Christmas Stocking Detail.jpg",
+      "drive_id": "11l35PZ685mYuJumyXwJlFNwz2O3gGs5E",
+      "format": "image",
+      "file": "photos/lf-6b73faafb996.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Puffy Christmas Stocking Detail",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2021,
+      "hue": 355,
+      "light": 0.708
+    },
+    {
+      "id": "lf-d62529f09710",
+      "title": "Banners_2021 / Merry Christmas Banner A",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2021"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2021/Merry Christmas Banner_A.jpg",
+      "drive_id": "1V_7eA_S9FrwqjfLGPcYWfwttaOuOBBLx",
+      "format": "image",
+      "file": "photos/lf-d62529f09710.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Merry Christmas Banner A",
+      "medium": "Banners & textiles",
+      "subjects": [
+        "Holidays"
+      ],
+      "year": 2021,
+      "hue": 5,
+      "light": 0.86
+    },
+    {
+      "id": "lf-350b8d576710",
+      "title": "Banners_2021 / Love at Frost Sight Detail",
+      "width": 1050,
+      "height": 700,
+      "collections": [
+        "Banners_2021"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2021/Love at Frost Sight Detail.jpg",
+      "drive_id": "1cI0OWodj-NZNJHhOB4HWe0mUQoRKtlX2",
+      "format": "image",
+      "file": "photos/lf-350b8d576710.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Love at Frost Sight Detail",
+      "medium": "Banners & textiles",
+      "subjects": [],
+      "year": 2021,
+      "hue": 355,
+      "light": 0.819
     }
   ],
   "home": [

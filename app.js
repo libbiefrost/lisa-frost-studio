@@ -5,6 +5,9 @@
 
 const view = document.querySelector('#view');
 let data, content, items = [], byId = {}, order = [];
+// Wall view state: one filter at a time, one sort.
+let filter = null;          // { kind: 'medium' | 'subjects' | 'series', value, label }
+let sortBy = 'shuffle';     // 'shuffle' | 'color' | 'newest' | 'oldest'
 
 // ---- Edit mode state (removals are kept in this browser only) ----
 let removed = [], showRemoved = false, lastRemoved = null, storageNotice = '';
@@ -72,12 +75,89 @@ function wall(list, build = piece) {
 }
 
 // ---- Pages ----
+function matches(item) {
+  if (!filter) return true;
+  const v = item[filter.kind];
+  return Array.isArray(v) ? v.includes(filter.value) : v === filter.value;
+}
+// Rainbow order: reds first, then orange, yellow, green, blue, indigo, violet, pinks.
+// Pieces with little color (sketches, black and white) come after, light to dark.
+const colorKey = item => item.hue == null ? 1000 + (1 - (item.light ?? 0.5)) : (item.hue + 15) % 360;
+function sorted(list) {
+  if (sortBy === 'color') return [...list].sort((a, b) => colorKey(a) - colorKey(b));
+  if (sortBy === 'newest' || sortBy === 'oldest') {
+    const dir = sortBy === 'newest' ? -1 : 1;
+    // Undated pieces go last, in their shuffled order.
+    return [...list].sort((a, b) => (a.year == null) - (b.year == null) || (a.year && b.year ? dir * (a.year - b.year) : 0));
+  }
+  return list;
+}
 function homePage() {
   const splash = make('section', null, 'splash'), logo = make('img');
   logo.src = 'assets/lisa-frost-logo.webp'; logo.alt = 'Lisa Frost'; logo.width = 1044; logo.height = 479;
   splash.append(logo);
-  view.append(splash, wall(order.filter(visible)));
+  const list = sorted(order.filter(x => visible(x) && matches(x)));
+  view.append(splash);
+  if (list.length) view.append(wall(list));
+  else view.append(make('p', 'Nothing here yet.', 'empty'));
 }
+
+// ---- Filter and sort menus (top right, home only) ----
+const SUBJECTS = ['Florals', 'Holidays', 'Portraits', 'Animals', 'Places'];
+function menuButton(label, checked, onPick) {
+  const b = make('button', label); b.type = 'button';
+  b.setAttribute('role', 'menuitemradio'); b.setAttribute('aria-checked', String(checked));
+  b.onclick = () => { onPick(); closeMenus(); applyWall(); };
+  return b;
+}
+function buildMenus() {
+  const f = document.querySelector('#menu-filter'), s = document.querySelector('#menu-sort');
+  f.replaceChildren(menuButton('All work', !filter, () => { filter = null; }));
+  const groups = [
+    ['Medium', 'medium', [...new Set(items.map(x => x.medium))].sort()],
+    ['Subject', 'subjects', SUBJECTS.filter(sub => items.some(x => (x.subjects || []).includes(sub)))],
+    ['Project', 'series', [...new Set(items.map(x => x.series))].sort()],
+  ];
+  for (const [title, kind, values] of groups) {
+    f.append(make('hr'), make('h3', title));
+    for (const value of values) {
+      f.append(menuButton(value, filter?.kind === kind && filter.value === value, () => { filter = { kind, value }; }));
+    }
+  }
+  const newest = sortBy === 'oldest' ? 'Oldest first' : 'Newest first';
+  s.replaceChildren(
+    menuButton('Shuffle', sortBy === 'shuffle', () => { sortBy = 'shuffle'; order = shuffle(items); }),
+    menuButton('Color', sortBy === 'color', () => { sortBy = 'color'; }),
+    menuButton(newest + (sortBy === 'newest' || sortBy === 'oldest' ? '  ⇅' : ''), sortBy === 'newest' || sortBy === 'oldest',
+      () => { sortBy = sortBy === 'newest' ? 'oldest' : sortBy === 'oldest' ? 'newest' : 'newest'; }),
+  );
+  const ft = document.querySelector('[data-menu="filter"]'), st = document.querySelector('[data-menu="sort"]');
+  ft.textContent = filter ? filter.value : 'Filter';
+  ft.classList.toggle('active', !!filter);
+  st.textContent = sortBy === 'shuffle' ? 'Sort' : sortBy === 'color' ? 'Color' : sortBy === 'newest' ? 'Newest' : 'Oldest';
+  st.classList.toggle('active', sortBy !== 'shuffle');
+}
+function closeMenus() {
+  document.querySelectorAll('.menu').forEach(m => m.hidden = true);
+  document.querySelectorAll('.control-toggle').forEach(b => b.setAttribute('aria-expanded', 'false'));
+}
+function applyWall() {
+  if (current().name !== '') { location.hash = '#/'; return; }
+  draw();
+  // Land on the artwork, just under the logo.
+  const w = view.querySelector('.wall, .empty');
+  if (w) scrollTo(0, w.getBoundingClientRect().top + scrollY - 70);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('.control-toggle');
+  if (t) {
+    const menu = document.querySelector('#menu-' + t.dataset.menu), open = menu.hidden;
+    closeMenus();
+    if (open) { buildMenus(); menu.hidden = false; t.setAttribute('aria-expanded', 'true'); }
+    return;
+  }
+  if (!e.target.closest('.menu')) closeMenus();
+});
 
 function workPage(id) {
   const item = byId[id];
@@ -182,6 +262,8 @@ function draw() {
   else if (name === 'about') aboutPage();
   else if (name === 'edit') editPage();
   else homePage(); // older links like #/paintings land on the full wall
+  document.querySelectorAll('[data-home-only]').forEach(el => el.hidden = name !== '');
+  if (items.length) buildMenus();
   document.querySelectorAll('nav a').forEach(a => {
     if (a.dataset.nav === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
@@ -200,7 +282,11 @@ function onRoute() {
 }
 document.addEventListener('click', e => { if (e.target.closest('.brand')) for (const k in scrolled) delete scrolled[k]; });
 addEventListener('hashchange', onRoute);
-addEventListener('keydown', e => { if (e.key === 'Escape' && current().name === 'work') history.back(); });
+addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (document.querySelector('.menu:not([hidden])')) closeMenus();
+  else if (current().name === 'work') history.back();
+});
 let lastCols = 0;
 addEventListener('resize', () => { const n = columnCount(); if (n !== lastCols) { lastCols = n; draw(); } });
 

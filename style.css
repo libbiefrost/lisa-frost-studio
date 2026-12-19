@@ -40,7 +40,23 @@ h1, h2, p { margin: 0; font-weight: 400; }
 }
 .brand, nav a { padding: 12px 0; }
 .brand { font-family: "Lisa Frost", var(--typeface); color: var(--red); font-size: 22px; line-height: 1; }
-nav a { color: var(--grey); transition: color .15s; }
+nav { display: flex; align-items: center; gap: 22px; }
+nav a, .control-toggle { color: var(--grey); transition: color .15s; }
+.control-toggle { padding: 12px 0; }
+.control-toggle:hover, .control-toggle[aria-expanded="true"], .control-toggle.active { color: var(--ink); }
+.control { position: relative; }
+.menu {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 3;
+  min-width: 190px; max-height: 70vh; overflow-y: auto;
+  background: #fff; border: var(--hair); padding: 10px 0;
+}
+.menu h3 { margin: 8px 16px 4px; font-size: 11px; font-weight: 400; color: var(--grey); }
+.menu h3:first-child { margin-top: 0; }
+.menu button { display: block; width: 100%; text-align: left; padding: 5px 16px; white-space: nowrap; }
+.menu button:hover { background: #f6f6f6; }
+.menu button[aria-checked="true"] { text-decoration: underline; text-decoration-thickness: .5px; text-underline-offset: 4px; }
+.menu hr { border: 0; border-top: var(--hair); margin: 8px 0; }
+.empty { color: var(--grey); padding: 40px 0; }
 nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
 
 main { padding: var(--edge); outline: none; min-height: 80vh; }
@@ -96,4 +112,6 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
   .focus img { max-height: 70vh; }
   .prose { margin-top: 24px; }
   .splash { padding: 4vh 2vw; }
+  nav { gap: 16px; }
+  .menu { position: fixed; left: var(--edge); right: var(--edge); top: 58px; min-width: 0; }
 }

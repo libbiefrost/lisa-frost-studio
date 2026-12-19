@@ -5,13 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lisa Frost</title>
 <meta name="description" content="Paintings, sketches, ceramics, furniture and murals by Lisa Frost.">
-<link rel="stylesheet" href="style.css?v=9">
-<script src="app.js?v=9" defer></script>
+<link rel="stylesheet" href="style.css?v=10">
+<script src="app.js?v=10" defer></script>
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="#/">Lisa Frost</a>
   <nav aria-label="Main">
+    <div class="control" data-home-only>
+      <button type="button" class="control-toggle" data-menu="filter" aria-expanded="false">Filter</button>
+      <div class="menu" id="menu-filter" hidden></div>
+    </div>
+    <div class="control" data-home-only>
+      <button type="button" class="control-toggle" data-menu="sort" aria-expanded="false">Sort</button>
+      <div class="menu" id="menu-sort" hidden></div>
+    </div>
     <a href="#/about" data-nav="about">About</a>
   </nav>
 </header>
