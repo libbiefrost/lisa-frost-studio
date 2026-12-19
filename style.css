@@ -1,6 +1,12 @@
 /* White ground, hairline black rules, nothing else. The artwork brings the color.
    To swap the typeface, change --typeface. */
 
+@font-face {
+  font-family: "Lisa Frost";
+  src: url("assets/LisaFrost-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
 :root {
   --typeface: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
   --ink: #000;
@@ -8,6 +14,7 @@
   --hair: .5px solid #000;
   --edge: 24px;
   --gap: 14px;
+  --red: #EE7061; /* sampled from the L in her logo */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -32,10 +39,19 @@ h1, h2, p { margin: 0; font-weight: 400; }
   background: #fff; border-bottom: var(--hair);
 }
 .brand, nav a { padding: 12px 0; }
+.brand { font-family: "Lisa Frost", var(--typeface); color: var(--red); font-size: 22px; line-height: 1; }
 nav a { color: var(--grey); transition: color .15s; }
 nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
 
 main { padding: var(--edge); outline: none; min-height: 80vh; }
+
+/* Landing: her logo fills the first screen, artwork starts below the fold */
+.splash {
+  height: calc(100svh - 52px - 2 * var(--edge));
+  display: flex; align-items: center; justify-content: center;
+  padding: 6vh 6vw; margin-bottom: var(--edge);
+}
+.splash img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
 
 /* Masonry: columns are filled by app.js, shortest column first */
 .wall { display: flex; gap: var(--gap); align-items: flex-start; }
@@ -60,6 +76,7 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
 .prose .slot { margin-top: 40px; padding-top: 16px; border-top: var(--hair); }
 .prose .slot h2 { font-size: 13px; color: var(--grey); margin-bottom: 6px; }
 .prose .slot img { max-width: 100%; height: auto; }
+.prose .slot a { display: block; text-decoration: underline; text-decoration-thickness: .5px; text-underline-offset: 4px; }
 
 /* Edit mode (#/edit), not linked anywhere */
 .edit-panel { max-width: 34em; padding: 14px 0; margin-bottom: var(--edge); border-block: var(--hair); }
@@ -77,4 +94,5 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
   :root { --edge: 16px; --gap: 10px; }
   .focus img { max-height: 70vh; }
   .prose { margin-top: 24px; }
+  .splash { padding: 4vh 2vw; }
 }

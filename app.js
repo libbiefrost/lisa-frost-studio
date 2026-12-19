@@ -73,7 +73,10 @@ function wall(list, build = piece) {
 
 // ---- Pages ----
 function homePage() {
-  view.append(wall(order.filter(visible)));
+  const splash = make('section', null, 'splash'), logo = make('img');
+  logo.src = 'assets/lisa-frost-logo.webp'; logo.alt = 'Lisa Frost'; logo.width = 1044; logo.height = 479;
+  splash.append(logo);
+  view.append(splash, wall(order.filter(visible)));
 }
 
 function workPage(id) {
@@ -103,17 +106,29 @@ function aboutPage() {
   const slots = [
     ['bio', 'Bio', (body, text) => text.split(/\n{2,}/).forEach(t => body.append(make('p', t.trim())))],
     ['studio_photo', 'Studio', (body, text) => { const el = make('img'); el.src = text; el.alt = 'Lisa Frost in the studio'; el.loading = 'lazy'; body.append(el); }],
-    ['contact', 'Contact', (body, text) => { const a = make('a', text); a.href = text.includes('@') && !text.startsWith('@') ? 'mailto:' + text : safeUrl(text); body.append(a); }],
-    ['instagram', 'Instagram', (body, text) => {
-      const a = make('a', text); a.href = safeUrl(text) || 'https://www.instagram.com/' + text.replace(/^@/, '') + '/';
-      a.target = '_blank'; a.rel = 'noopener'; body.append(a);
-    }],
   ];
   for (const [key, title, fill] of slots) {
     const text = filled(about[key]);
     if (!text) continue;
     const slot = make('section', null, 'slot'), body = make('div');
     slot.append(make('h2', title), body); fill(body, text); box.append(slot);
+  }
+  // Channels: Instagram, Facebook, email, in that order. Each shows only once it has a value.
+  const channels = [];
+  const ig = filled(about.instagram);
+  if (ig) channels.push([ig, safeUrl(ig) || 'https://www.instagram.com/' + ig.replace(/^@/, '') + '/']);
+  const fb = safeUrl(filled(about.facebook));
+  if (fb) channels.push([fb.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), fb]);
+  const email = filled(about.email);
+  if (email && email.includes('@')) channels.push([email, 'mailto:' + email]);
+  if (channels.length) {
+    const slot = make('section', null, 'slot'), body = make('div');
+    for (const [label, href] of channels) {
+      const a = make('a', label); a.href = href;
+      if (!href.startsWith('mailto:')) { a.target = '_blank'; a.rel = 'noopener'; }
+      body.append(a);
+    }
+    slot.append(make('h2', 'Channels'), body); box.append(slot);
   }
   view.append(box);
   document.title = 'About — Lisa Frost';
