@@ -6484,6 +6484,1446 @@
       "section": "paintings",
       "series": "Early Paintings 1988–2010",
       "display_title": "Acrylic Portrait of Martin Luther King Jr"
+    },
+    {
+      "id": "lf-44d9fca2b0db",
+      "title": "Ornaments_Holiday / Painted Elf Ornament on Paneled Door",
+      "width": 591,
+      "height": 1050,
+      "collections": [
+        "Ornaments_Holiday"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Ornaments_Holiday/Painted Elf Ornament on Paneled Door.png",
+      "drive_id": "1Yxi0Dd66P6Jf2ZCLodB0TGe-YxZaqLZc",
+      "format": "image",
+      "file": "photos/lf-44d9fca2b0db.webp",
+      "section": "objects",
+      "series": "Holiday Ornaments",
+      "display_title": "Painted Elf Ornament on Paneled Door"
+    },
+    {
+      "id": "lf-e7385b527e7b",
+      "title": "Banners_2017 / Santa Believe Holiday Banner on White",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2017"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2017/Santa Believe Holiday Banner on White.png",
+      "drive_id": "1_P95PczmgFKZb0-nUMT1SBWi72qor7su",
+      "format": "image",
+      "file": "photos/lf-e7385b527e7b.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Santa Believe Holiday Banner on White"
+    },
+    {
+      "id": "lf-5323eab5d807",
+      "title": "Banners_2017 / Red Naughty Banner with Ribbon and Elf",
+      "width": 960,
+      "height": 1050,
+      "collections": [
+        "Banners_2017"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2017/Red Naughty Banner with Ribbon and Elf.png",
+      "drive_id": "11F7229fKxW756RL9xrPKNr5SBUeYVf3K",
+      "format": "image",
+      "file": "photos/lf-5323eab5d807.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Red Naughty Banner with Ribbon and Elf"
+    },
+    {
+      "id": "lf-668364d831af",
+      "title": "Banners_2017 / Four Hand-Painted Believe Santa Banners",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Banners_2017"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2017/Four Hand-Painted Believe Santa Banners.png",
+      "drive_id": "1Jgsrcm1Bi97upMdTYrLzofHw8l6Ra4Ib",
+      "format": "image",
+      "file": "photos/lf-668364d831af.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Four Hand-Painted Believe Santa Banners"
+    },
+    {
+      "id": "lf-b319dbedc8b5",
+      "title": "Banners_2013 / Wreath of Loops Lisa Frost",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Wreath of Loops Lisa Frost.png",
+      "drive_id": "1Iv_t8RO6nBdWsK6CYwfvIwW5SlYnGED-",
+      "format": "image",
+      "file": "photos/lf-b319dbedc8b5.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Wreath of Loops Lisa Frost"
+    },
+    {
+      "id": "lf-683ec04b4adc",
+      "title": "Banners_2013 / Stacked Snowmen Puffy Banner",
+      "width": 1050,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Stacked Snowmen Puffy Banner.png",
+      "drive_id": "1vOzBhM2fvc25_VNVoYCjv-VDRNoZukLv",
+      "format": "image",
+      "file": "photos/lf-683ec04b4adc.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Stacked Snowmen Puffy Banner"
+    },
+    {
+      "id": "lf-0a5b5382a366",
+      "title": "Banners_2013 / Love at Frost Sight",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Love at Frost Sight.png",
+      "drive_id": "1cHrVEiQzvx-YjNoDfFQkbJ7Y118WhrTv",
+      "format": "image",
+      "file": "photos/lf-0a5b5382a366.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Love at Frost Sight"
+    },
+    {
+      "id": "lf-839f1ed59e57",
+      "title": "Banners_2013 / Lisa Frost Chanukah Banner with Gold Menorah",
+      "width": 698,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Lisa Frost Chanukah Banner with Gold Menorah.png",
+      "drive_id": "1sMbP0OcpQ8qIA0mSRipoEz09C31Izfb9",
+      "format": "image",
+      "file": "photos/lf-839f1ed59e57.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Lisa Frost Chanukah Banner with Gold Menorah"
+    },
+    {
+      "id": "lf-92d220806767",
+      "title": "Banners_2013 / Advent LIghts on Tree Banner",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Advent LIghts on Tree Banner.png",
+      "drive_id": "1-maFYQpkZzAjROPzw-y8crbuRSL53MQP",
+      "format": "image",
+      "file": "photos/lf-92d220806767.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Advent LIghts on Tree Banner"
+    },
+    {
+      "id": "lf-e62d963609d8",
+      "title": "Banners_2011 / draft Santa Stops Here banner",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2011"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2011/draft_Santa Stops Here banner.png",
+      "drive_id": "1WhGs1IsCulGjYtue3dStOLDabKifva1V",
+      "format": "image",
+      "file": "photos/lf-e62d963609d8.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "draft Santa Stops Here banner"
+    },
+    {
+      "id": "lf-9d3abda58fc1",
+      "title": "Banners_2011 / Star Christmas Tree Puffy",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2011"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2011/Star Christmas Tree Puffy.png",
+      "drive_id": "1T1FQ26Ovr-GRiIV3oYZ6XZOzF4uh_j7N",
+      "format": "image",
+      "file": "photos/lf-9d3abda58fc1.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Star Christmas Tree Puffy"
+    },
+    {
+      "id": "lf-2d8189994cca",
+      "title": "Banners_2011 / Santa Stop here Banner",
+      "width": 1050,
+      "height": 960,
+      "collections": [
+        "Banners_2011"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2011/Santa Stop here Banner.png",
+      "drive_id": "1CuU5sLuGpJMFVAbWOo5KCugHcfFJF4ww",
+      "format": "image",
+      "file": "photos/lf-2d8189994cca.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Santa Stop here Banner"
+    },
+    {
+      "id": "lf-3e8352d0768f",
+      "title": "Banners_2011 / Reindeer Banner",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2011"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2011/Reindeer Banner.png",
+      "drive_id": "1S8Vc3-Q9I0Hbn1oRvtOIYl8QZ1WeV9E9",
+      "format": "image",
+      "file": "photos/lf-3e8352d0768f.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Reindeer Banner"
+    },
+    {
+      "id": "lf-aab6d3f70cf7",
+      "title": "Banners_2008 / Hand-painted Happy Holidays door banner",
+      "width": 591,
+      "height": 1050,
+      "collections": [
+        "Banners_2008"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2008/Hand-painted Happy Holidays door banner.png",
+      "drive_id": "1rEKghrbibr6mml1F8nVWQJNMBQ6elN6r",
+      "format": "image",
+      "file": "photos/lf-aab6d3f70cf7.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Hand-painted Happy Holidays door banner"
+    },
+    {
+      "id": "lf-397c0cc602a8",
+      "title": "Banners_2006 / Three charming hand-painted snowman ornaments",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Banners_2006"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2006/Three charming hand-painted snowman ornaments.png",
+      "drive_id": "1jJIJuyR1kHVIIp2so6I0Iv_Za-VP2KA8",
+      "format": "image",
+      "file": "photos/lf-397c0cc602a8.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Three charming hand-painted snowman ornaments"
+    },
+    {
+      "id": "lf-81dcef98f34b",
+      "title": "Banners_2006 / Snowman Furry Boots",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2006"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2006/Snowman Furry Boots.png",
+      "drive_id": "1VLbU78pP4eK4EePlZt4QTjNOSvRKNA9_",
+      "format": "image",
+      "file": "photos/lf-81dcef98f34b.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Snowman Furry Boots"
+    },
+    {
+      "id": "lf-500da78efcff",
+      "title": "Banners_Fall / TH Large Turkey Banner",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/TH_Large Turkey Banner.png",
+      "drive_id": "17D3A7GMB6mHhhOqF6iFUhvDNMXQjppIk",
+      "format": "image",
+      "file": "photos/lf-500da78efcff.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "TH Large Turkey Banner"
+    },
+    {
+      "id": "lf-e3b9d269b91c",
+      "title": "Banners_Fall / TH Give Thanks Turkey",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/TH_Give Thanks Turkey.png",
+      "drive_id": "19yK5NMFsgTYMfmRHw8Uh-5cgMlrFl2Me",
+      "format": "image",
+      "file": "photos/lf-e3b9d269b91c.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "TH Give Thanks Turkey"
+    },
+    {
+      "id": "lf-75b31d3fc9f7",
+      "title": "Banners_Fall / TH  Thanksgiving  Personaized Bannerpng",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/TH_ Thanksgiving_ Personaized Bannerpng",
+      "drive_id": "1hgWkTBgYPsLkUqWNnWPZAdJkEBLsWTj8",
+      "format": "image",
+      "file": "photos/lf-75b31d3fc9f7.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "TH  Thanksgiving  Personaized Bannerpng"
+    },
+    {
+      "id": "lf-ae19ea1e3967",
+      "title": "Banners_Fall / Fall Pumpkin Banner",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/Fall_Pumpkin Banner.png",
+      "drive_id": "1jJYIN2Mcs0nfhsYCcq0vzHz18nVdxq7o",
+      "format": "image",
+      "file": "photos/lf-ae19ea1e3967.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Fall Pumpkin Banner"
+    },
+    {
+      "id": "lf-562d8dfeb4bd",
+      "title": "Sketches / Nordstrom Anniversary sale 2026",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/Nordstrom Anniversary sale 2026.png",
+      "drive_id": "1HqX5jcrUPz2prIZAk7-SQgJsrFIgYs3i",
+      "format": "image",
+      "file": "photos/lf-562d8dfeb4bd.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "Nordstrom Anniversary sale 2026"
+    },
+    {
+      "id": "lf-4b308e786e9d",
+      "title": "Little Frosty_Art and Decor for Children / 2013 She Loved Life",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Little Frosty_Art and Decor for Children"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Little Frosty_Art and Decor for Children/2013_She Loved Life .png",
+      "drive_id": "1JXilYPsFRxRq_jfcBl5O_Ie6ypzHH2rH",
+      "format": "image",
+      "file": "photos/lf-4b308e786e9d.webp",
+      "section": "objects",
+      "series": "Little Frosty Art and Decor for Children",
+      "display_title": "2013 She Loved Life"
+    },
+    {
+      "id": "lf-69d507f3610b",
+      "title": "Glassware / Birthday Frostini",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Glassware"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Glassware/Birthday Frostini.png",
+      "drive_id": "1E-qvDnFStyzx7z3QdH4PTbe10V05nWJ_",
+      "format": "image",
+      "file": "photos/lf-69d507f3610b.webp",
+      "section": "objects",
+      "series": "Glassware",
+      "display_title": "Birthday Frostini"
+    },
+    {
+      "id": "lf-0dc5b8049fc1",
+      "title": "Glassware / Birthday Frostini with Vanilla Scoop-1",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Glassware"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Glassware/Birthday Frostini with Vanilla Scoop-1.png",
+      "drive_id": "11Ez4BmGJQirnbV71w2B8x6uFZUTeTZNL",
+      "format": "image",
+      "file": "photos/lf-0dc5b8049fc1.webp",
+      "section": "objects",
+      "series": "Glassware",
+      "display_title": "Birthday Frostini with Vanilla Scoop-1"
+    },
+    {
+      "id": "lf-be9ff48bec00",
+      "title": "Birthday Celebration / Birthday Frostini",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Birthday Celebration"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Birthday Celebration/Birthday Frostini.png",
+      "drive_id": "1mbsqumke5bKGEwa3B2XDerH8KMJazrc0",
+      "format": "image",
+      "file": "photos/lf-be9ff48bec00.webp",
+      "section": "objects",
+      "series": "Birthday Celebration",
+      "display_title": "Birthday Frostini"
+    },
+    {
+      "id": "lf-043694691f6b",
+      "title": "Birthday Celebration / Birthday Frostini with Vanilla Scoop-1",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Birthday Celebration"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Birthday Celebration/Birthday Frostini with Vanilla Scoop-1.png",
+      "drive_id": "1MMMQWGwtCkOCaw2IzQcvK4tiZSnykgS-",
+      "format": "image",
+      "file": "photos/lf-043694691f6b.webp",
+      "section": "objects",
+      "series": "Birthday Celebration",
+      "display_title": "Birthday Frostini with Vanilla Scoop-1"
+    },
+    {
+      "id": "lf-b5e541f08be3",
+      "title": "Banners_Fall / TH Gobble Gobble with feathers",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/TH_Gobble_Gobble with feathers.png",
+      "drive_id": "1D1sEf3FHGsCpVChlboMXLzKpEsUeAVxa",
+      "format": "image",
+      "file": "photos/lf-b5e541f08be3.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "TH Gobble Gobble with feathers"
+    },
+    {
+      "id": "lf-c9e0ce6972d0",
+      "title": "Banners_Fall / TH Give Thanks Bird",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/TH_Give Thanks Bird.png",
+      "drive_id": "149wmwbPaO6orPSmy8z1KmSQurvbpMXDG",
+      "format": "image",
+      "file": "photos/lf-c9e0ce6972d0.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "TH Give Thanks Bird"
+    },
+    {
+      "id": "lf-6389a49f4cde",
+      "title": "Banners_Fall / Halloween Jacko 2009",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/Halloween_Jacko_2009.png",
+      "drive_id": "1ne3CGV3wC-AbiDCV8FhKqDWL1cHFayX9",
+      "format": "image",
+      "file": "photos/lf-6389a49f4cde.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Halloween Jacko 2009"
+    },
+    {
+      "id": "lf-e4b7031d5599",
+      "title": "Banners_Fall / Halloween banner 2009-4",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_Fall"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_Fall/Halloween banner_2009-4.png",
+      "drive_id": "1eXKNVw64cKS5QXl5ifAB4KW4er8G3JbR",
+      "format": "image",
+      "file": "photos/lf-e4b7031d5599.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Halloween banner 2009-4"
+    },
+    {
+      "id": "lf-30349981e6d2",
+      "title": "Banners_2013 / Puffy Santa and reindeer 14 x48",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2013"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2013/Puffy_Santa and reindeer 14 x48.png",
+      "drive_id": "18Imn8lejzI3O1IZ4TizUJTsB0Wt7Julx",
+      "format": "image",
+      "file": "photos/lf-30349981e6d2.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Puffy Santa and reindeer 14 x48"
+    },
+    {
+      "id": "lf-a41475ac6948",
+      "title": "Banners_2010 / experimental Banner concept 2010",
+      "width": 697,
+      "height": 1050,
+      "collections": [
+        "Banners_2010"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2010/experimental Banner concept 2010.png",
+      "drive_id": "1HdrMjIiOi3_LP7o05kLDTf3aQ79hLnFD",
+      "format": "image",
+      "file": "photos/lf-a41475ac6948.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "experimental Banner concept 2010"
+    },
+    {
+      "id": "lf-37b61ff9c386",
+      "title": "Banners_2010 / Lisa Frost holiday stocking and wreath banner",
+      "width": 1050,
+      "height": 960,
+      "collections": [
+        "Banners_2010"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2010/Lisa Frost holiday stocking and wreath banner.png",
+      "drive_id": "1GQF8flY5qXTYgGyukG8mwfn-SlMMu7O4",
+      "format": "image",
+      "file": "photos/lf-37b61ff9c386.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Lisa Frost holiday stocking and wreath banner"
+    },
+    {
+      "id": "lf-070b47dd04f5",
+      "title": "Banners_2010 / Ho Ho Ho Santa Banner Detail",
+      "width": 697,
+      "height": 1050,
+      "collections": [
+        "Banners_2010"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2010/Ho Ho Ho Santa Banner Detail.png",
+      "drive_id": "18iuUg0hVTR5JepFnsqNUS6BEPcwwEPGS",
+      "format": "image",
+      "file": "photos/lf-070b47dd04f5.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Ho Ho Ho Santa Banner Detail"
+    },
+    {
+      "id": "lf-849f36264c61",
+      "title": "Banners_2010 / Burgundy Merry Christmas 3DPoinsettia",
+      "width": 1050,
+      "height": 700,
+      "collections": [
+        "Banners_2010"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2010/Burgundy Merry Christmas 3DPoinsettia.png",
+      "drive_id": "1K283aawdmcew3tgxIc7FuuOY7IFYSud7",
+      "format": "image",
+      "file": "photos/lf-849f36264c61.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Burgundy Merry Christmas 3DPoinsettia"
+    },
+    {
+      "id": "lf-aa2573589a22",
+      "title": "Banners_2009 / Holiday Table Runner and Poinsettia Stocking",
+      "width": 697,
+      "height": 1050,
+      "collections": [
+        "Banners_2009"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2009/Holiday Table Runner and Poinsettia Stocking.png",
+      "drive_id": "13wXfBf_NqxQyCwSmcuvOzUv_R6zCAPis",
+      "format": "image",
+      "file": "photos/lf-aa2573589a22.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Holiday Table Runner and Poinsettia Stocking"
+    },
+    {
+      "id": "lf-2a7dc6fc1111",
+      "title": "Banners_2008 / Green Dot SMALL Stocking Ornament",
+      "width": 1050,
+      "height": 842,
+      "collections": [
+        "Banners_2008"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2008/Green Dot SMALL Stocking Ornament.png",
+      "drive_id": "18KHs-sl8BeE2jazB48DDcZPHzvp-X4OO",
+      "format": "image",
+      "file": "photos/lf-2a7dc6fc1111.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Green Dot SMALL Stocking Ornament"
+    },
+    {
+      "id": "lf-cef8a0b4d013",
+      "title": "Banners_2008 / Green Dot MANTLE Stocking",
+      "width": 947,
+      "height": 1050,
+      "collections": [
+        "Banners_2008"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2008/Green Dot MANTLE Stocking.png",
+      "drive_id": "16ZCCtIjbEj2URiT5AkyJwyb01xONY0rB",
+      "format": "image",
+      "file": "photos/lf-cef8a0b4d013.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Green Dot MANTLE Stocking"
+    },
+    {
+      "id": "lf-d9c573b39d30",
+      "title": "Banners_2008 / Green Dot LARGE Christmas Stocking",
+      "width": 613,
+      "height": 1050,
+      "collections": [
+        "Banners_2008"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2008/Green Dot LARGE Christmas Stocking.png",
+      "drive_id": "1DZFyV3HOXp1cp4QwYbxjLWrit6HkdZ5L",
+      "format": "image",
+      "file": "photos/lf-d9c573b39d30.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Green Dot LARGE Christmas Stocking"
+    },
+    {
+      "id": "lf-f96204b3c957",
+      "title": "Banners_2007 / Welcome Banner 2007",
+      "width": 1050,
+      "height": 700,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Welcome Banner_2007.png",
+      "drive_id": "1uuGHgR--946oJmwAScown-f77va-P8tp",
+      "format": "image",
+      "file": "photos/lf-f96204b3c957.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Welcome Banner 2007"
+    },
+    {
+      "id": "lf-5cc84093ab8d",
+      "title": "Banners_2007 / Two Nativity banners with golden fringe",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Two Nativity banners with golden fringe.png",
+      "drive_id": "13w7LUiaftae0usm5zGhAJY7IQhVPfjaP",
+      "format": "image",
+      "file": "photos/lf-5cc84093ab8d.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Two Nativity banners with golden fringe"
+    },
+    {
+      "id": "lf-65df83a34c28",
+      "title": "Banners_2007 / Two Advent banners with golden fringe",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Two Advent banners with golden fringe.png",
+      "drive_id": "1yNwCXGJ7b3kPUJtLdwF2QJOMyepnKqPO",
+      "format": "image",
+      "file": "photos/lf-65df83a34c28.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Two Advent banners with golden fringe"
+    },
+    {
+      "id": "lf-2d851663f177",
+      "title": "Banners_2007 / Snowman 2007",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Snowman_2007.png",
+      "drive_id": "19TvKHKcYyXCyao9sMc3ZDn4xxtz9kEjj",
+      "format": "image",
+      "file": "photos/lf-2d851663f177.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Snowman 2007"
+    },
+    {
+      "id": "lf-32a7cb5f6b4c",
+      "title": "Banners_2007 / Snowman with jewel colors 2007",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Snowman with jewel colors_2007.png",
+      "drive_id": "13_5czj2KfkSk9caPfnIH_WQgkMwDfMok",
+      "format": "image",
+      "file": "photos/lf-32a7cb5f6b4c.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Snowman with jewel colors 2007"
+    },
+    {
+      "id": "lf-0311ec436038",
+      "title": "Banners_2007 / Snow Girls Banners 2007",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Snow Girls Banners_2007.png",
+      "drive_id": "1z10wUmBIgZew_R_YyNt_euehNgj5XWzI",
+      "format": "image",
+      "file": "photos/lf-0311ec436038.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Snow Girls Banners 2007"
+    },
+    {
+      "id": "lf-e62f9e911273",
+      "title": "Banners_2007 / Hanukkah menorah banner",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Hanukkah menorah banner.png",
+      "drive_id": "1nsZIcFeBb1hlBnePVfcVH0z0QZFFoUUf",
+      "format": "image",
+      "file": "photos/lf-e62f9e911273.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Hanukkah menorah banner"
+    },
+    {
+      "id": "lf-620eeb81cfca",
+      "title": "Banners_2007 / Glittery penguin holiday banner",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2007"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2007/Glittery penguin holiday banner.png",
+      "drive_id": "1BaDnUhJPeS0MtkJdZng6ZZXodoey9-OA",
+      "format": "image",
+      "file": "photos/lf-620eeb81cfca.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Glittery penguin holiday banner"
+    },
+    {
+      "id": "lf-353d08534633",
+      "title": "Banners_2006 / Santa Profile 2008",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2006"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2006/Santa_Profile_2008.png",
+      "drive_id": "1nZKEy7WkcMGszmVgY7b-AP8rU-UYTIB_",
+      "format": "image",
+      "file": "photos/lf-353d08534633.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Santa Profile 2008"
+    },
+    {
+      "id": "lf-9813da8c949e",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Tshirt Artwork 2018",
+      "width": 856,
+      "height": 1050,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Tshirt_Artwork_2018.png",
+      "drive_id": "1wq8wdnSC_lj9Sx_DLdeKXJEGXwh7ZML0",
+      "format": "image",
+      "file": "photos/lf-9813da8c949e.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Tshirt Artwork 2018"
+    },
+    {
+      "id": "lf-3d95cd985a96",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Promotional Poster 2018",
+      "width": 808,
+      "height": 1050,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Promotional Poster_2018.png",
+      "drive_id": "1g_wOUydqjK3gCyoy8WREv3kn_DWdsVL0",
+      "format": "image",
+      "file": "photos/lf-3d95cd985a96.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Promotional Poster 2018"
+    },
+    {
+      "id": "lf-17df8c61a12e",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Mug 2018",
+      "width": 1050,
+      "height": 877,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Mug_2018.JPG",
+      "drive_id": "1aHBNk6Yvd8W_8I7Yvs3v4v83NFv8pR9_",
+      "format": "image",
+      "file": "photos/lf-17df8c61a12e.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Mug 2018"
+    },
+    {
+      "id": "lf-34db49f523c0",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Calendar Cover",
+      "width": 1050,
+      "height": 1050,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Calendar_Cover.png",
+      "drive_id": "1govBaXNSBSFyZTxa1XqpgT32dIM6awIf",
+      "format": "image",
+      "file": "photos/lf-34db49f523c0.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Calendar Cover"
+    },
+    {
+      "id": "lf-7d9a0c2ebcff",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Calendar 7July",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Calendar_7July.jpg",
+      "drive_id": "1mUNtAVCj8t-qeHlXiUibjj6YwQgoHEoe",
+      "format": "image",
+      "file": "photos/lf-7d9a0c2ebcff.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Calendar 7July"
+    },
+    {
+      "id": "lf-1688db466713",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Calendar 12December",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Calendar_12December.jpg",
+      "drive_id": "1tDLRe_zNPudrQFIt_oqYK4rQtBkOa-Z9",
+      "format": "image",
+      "file": "photos/lf-1688db466713.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Calendar 12December"
+    },
+    {
+      "id": "lf-aba9e1ad67f0",
+      "title": "Restaurant_Beefaroo_Installation and Merchandise_2018 / Calendar 11November",
+      "width": 1050,
+      "height": 788,
+      "collections": [
+        "Restaurant_Beefaroo_Installation and Merchandise_2018"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Restaurant_Beefaroo_Installation and Merchandise_2018/Calendar_11November.jpg",
+      "drive_id": "1C5L0SfpfcLs-LArSdUqGsehTSXJpDq0h",
+      "format": "image",
+      "file": "photos/lf-aba9e1ad67f0.webp",
+      "section": "objects",
+      "series": "Beef-A-Roo 2018",
+      "display_title": "Calendar 11November"
+    },
+    {
+      "id": "lf-d3d2e8f6b29f",
+      "title": "Pillows / Libbie Christmas Letter-to-Santa Pillowcase",
+      "width": 1050,
+      "height": 699,
+      "collections": [
+        "Pillows"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Pillows/Libbie Christmas Letter-to-Santa Pillowcase.png",
+      "drive_id": "1pYIECIdrK3gkR0dbefbTfKB6Xhel3PSq",
+      "format": "image",
+      "file": "photos/lf-d3d2e8f6b29f.webp",
+      "section": "objects",
+      "series": "Pillows",
+      "display_title": "Libbie Christmas Letter-to-Santa Pillowcase"
+    },
+    {
+      "id": "lf-569d0ff87527",
+      "title": "Pillows / 2012  Heart Pillow 12 x19",
+      "width": 819,
+      "height": 1050,
+      "collections": [
+        "Pillows"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Pillows/2012_ Heart Pillow 12 x19.png",
+      "drive_id": "19MY2bD_8nlVjpkvSyv6uu6GJns8Qms_Z",
+      "format": "image",
+      "file": "photos/lf-569d0ff87527.webp",
+      "section": "objects",
+      "series": "Pillows",
+      "display_title": "2012  Heart Pillow 12 x19"
+    },
+    {
+      "id": "lf-533b1b3cbb76",
+      "title": "Sketches / sunnyclouds-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/sunnyclouds-8x10.jpg",
+      "drive_id": "1BVeVqVCFH1-bUQ9YnC8ffAR1dj25gOJn",
+      "format": "image",
+      "file": "photos/lf-533b1b3cbb76.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "sunnyclouds-8x10"
+    },
+    {
+      "id": "lf-3f5ad60aed8b",
+      "title": "Sketches / soccerskills-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/soccerskills-8x10.jpg",
+      "drive_id": "1YstprIjxU1PbUhNFp_-UuPVu39tTeRXV",
+      "format": "image",
+      "file": "photos/lf-3f5ad60aed8b.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "soccerskills-8x10"
+    },
+    {
+      "id": "lf-41f1778d8b88",
+      "title": "Sketches / shiba-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/shiba-8x10.jpg",
+      "drive_id": "1AiBL9mnl1MeRoqPCY2SgrwCbxQqd1rZ-",
+      "format": "image",
+      "file": "photos/lf-41f1778d8b88.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "shiba-8x10"
+    },
+    {
+      "id": "lf-222f852fb61e",
+      "title": "Sketches / runner-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/runner-8x10.jpg",
+      "drive_id": "13sy7p5IQ1dYA41Rp9Sunbe3rm2XtuGkI",
+      "format": "image",
+      "file": "photos/lf-222f852fb61e.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "runner-8x10"
+    },
+    {
+      "id": "lf-663e49be4837",
+      "title": "Sketches / neverdoubt-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/neverdoubt-8x10.jpg",
+      "drive_id": "1VFeUD1A2FPV6hU70pOWjSSK7TRQW_TAN",
+      "format": "image",
+      "file": "photos/lf-663e49be4837.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "neverdoubt-8x10"
+    },
+    {
+      "id": "lf-fadbaa2e2c68",
+      "title": "Sketches / looking-for-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/looking-for-8x10.jpg",
+      "drive_id": "1U0Crbj-fx-Ppw-m8cD244YZwCph0SMVf",
+      "format": "image",
+      "file": "photos/lf-fadbaa2e2c68.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "looking-for-8x10"
+    },
+    {
+      "id": "lf-f532cc0fb391",
+      "title": "Sketches / jellyfish-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/jellyfish-8x10.jpg",
+      "drive_id": "1kwUvqCpo7RRor8AZ1v73y6V5dGLHV_gQ",
+      "format": "image",
+      "file": "photos/lf-f532cc0fb391.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "jellyfish-8x10"
+    },
+    {
+      "id": "lf-b4e6d7971105",
+      "title": "Sketches / intuition-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/intuition-8x10.jpg",
+      "drive_id": "1em5Fg455OPOtc4IgMpO0bO1v-l4h_hzX",
+      "format": "image",
+      "file": "photos/lf-b4e6d7971105.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "intuition-8x10"
+    },
+    {
+      "id": "lf-994fe5c14352",
+      "title": "Sketches / happy-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/happy-8x10.jpg",
+      "drive_id": "1CCvSNsCPyO7t6jvmGbC26iEAK4IFNdDm",
+      "format": "image",
+      "file": "photos/lf-994fe5c14352.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "happy-8x10"
+    },
+    {
+      "id": "lf-d8646df168e9",
+      "title": "Sketches / early-bird-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/early-bird-8x10.jpg",
+      "drive_id": "11fiuI4fpyy3VRLiAgk6MMoUlTTqsTyyn",
+      "format": "image",
+      "file": "photos/lf-d8646df168e9.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "early-bird-8x10"
+    },
+    {
+      "id": "lf-14f3516da8d8",
+      "title": "Sketches / bepresent-8x10-2",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/bepresent-8x10-2.jpg",
+      "drive_id": "1-QmwGdHllbqUH413ECvP7GCNWgRGb3oE",
+      "format": "image",
+      "file": "photos/lf-14f3516da8d8.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "bepresent-8x10-2"
+    },
+    {
+      "id": "lf-220c848f40de",
+      "title": "Sketches / animals-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/animals-8x10.jpg",
+      "drive_id": "1Zp0cL5FjyKmY5FRszzVeA-Kh9F19KVKB",
+      "format": "image",
+      "file": "photos/lf-220c848f40de.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "animals-8x10"
+    },
+    {
+      "id": "lf-90782a4dc8aa",
+      "title": "Sketches / Pope-Francis-8x10-Watermark",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/Pope-Francis-8x10-Watermark.jpg",
+      "drive_id": "1wgDDJ4Gqd1EyS0kta3zJgq5Z2ZF-kWqr",
+      "format": "image",
+      "file": "photos/lf-90782a4dc8aa.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "Pope-Francis-8x10-Watermark"
+    },
+    {
+      "id": "lf-9a0a31116353",
+      "title": "Sketches / HotAirBalloons-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/HotAirBalloons-8x10.jpg",
+      "drive_id": "1w14i4JSUf_aQfA33vlb_V0CQLAfNEQRC",
+      "format": "image",
+      "file": "photos/lf-9a0a31116353.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "HotAirBalloons-8x10"
+    },
+    {
+      "id": "lf-22e56eec6f2f",
+      "title": "Sketches / Callialilies-8x10",
+      "width": 840,
+      "height": 1050,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/Callialilies-8x10.jpg",
+      "drive_id": "1to1xU2g6JGZYiELT8w6B2_KZw30oagft",
+      "format": "image",
+      "file": "photos/lf-22e56eec6f2f.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "Callialilies-8x10"
+    },
+    {
+      "id": "lf-fccd8a9eeaaa",
+      "title": "Sketches / Butterfly-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/Butterfly-8x10.jpg",
+      "drive_id": "1LbW7lB-fa7Z9PZ-ZPiZkR_k7DYQDJRBN",
+      "format": "image",
+      "file": "photos/lf-fccd8a9eeaaa.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "Butterfly-8x10"
+    },
+    {
+      "id": "lf-8fcdbdcd4f53",
+      "title": "Sketches / BlessThem-8x10",
+      "width": 1050,
+      "height": 840,
+      "collections": [
+        "Sketches"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Sketches/BlessThem-8x10.jpg",
+      "drive_id": "1sqHI3juYS9qpWMaStG_1ExKJiQSyFiZ8",
+      "format": "image",
+      "file": "photos/lf-8fcdbdcd4f53.webp",
+      "section": "practice",
+      "series": "Sketches",
+      "display_title": "BlessThem-8x10"
+    },
+    {
+      "id": "lf-b23b8360b349",
+      "title": "Early_Works/Early Paintings 1988-2010 / Boylan Art",
+      "width": 787,
+      "height": 1050,
+      "collections": [
+        "Early_Works/Early Paintings 1988-2010"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Early_Works/Early Paintings 1988-2010/Boylan_Art.jpg",
+      "drive_id": "1XsjZOBZpUsKaaxDmjZzXEwzJKCHv87Kf",
+      "format": "image",
+      "file": "photos/lf-b23b8360b349.webp",
+      "section": "paintings",
+      "series": "Early Paintings 1988–2010",
+      "display_title": "Boylan Art"
+    },
+    {
+      "id": "lf-7db55cdb3534",
+      "title": "Banners_FELTforyou_2014 / Be Kind",
+      "width": 480,
+      "height": 720,
+      "collections": [
+        "Banners_FELTforyou_2014"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_FELTforyou_2014/Be Kind.jpg",
+      "drive_id": "1z2FV1ySt52j9n83orT2CuGq9heRko1gB",
+      "format": "image",
+      "file": "photos/lf-7db55cdb3534.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Be Kind"
+    },
+    {
+      "id": "lf-7348d08bfb67",
+      "title": "Banners_2022 / Stargazer Banner",
+      "width": 1050,
+      "height": 700,
+      "collections": [
+        "Banners_2022"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2022/Stargazer Banner.jpg",
+      "drive_id": "1Kd556p-8K4WftBNLreRIea7l_b7g1t_r",
+      "format": "image",
+      "file": "photos/lf-7348d08bfb67.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Stargazer Banner"
+    },
+    {
+      "id": "lf-951dfde0fc6a",
+      "title": "Banners_2022 / Birthday Banner",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2022"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2022/Birthday Banner.jpg",
+      "drive_id": "1OHtCK4D2ylBSFWcUYXr0wgKnyNbs51Qq",
+      "format": "image",
+      "file": "photos/lf-951dfde0fc6a.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Birthday Banner"
+    },
+    {
+      "id": "lf-b0a05feb794d",
+      "title": "Banners_2021 / Puffy Heart Pink Swirls",
+      "width": 700,
+      "height": 1050,
+      "collections": [
+        "Banners_2021"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2021/Puffy Heart Pink Swirls.jpg",
+      "drive_id": "1tWPC4zS4UB0UK75gIkWsikhnA5zJtqSm",
+      "format": "image",
+      "file": "photos/lf-b0a05feb794d.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Puffy Heart Pink Swirls"
+    },
+    {
+      "id": "lf-139067d0e0f4",
+      "title": "Banners_2015 / Frosty Family 18x12.5",
+      "width": 1025,
+      "height": 1050,
+      "collections": [
+        "Banners_2015"
+      ],
+      "tags": [],
+      "colors": [],
+      "source_path": "Banners_2015/Frosty Family 18x12.5.jpg",
+      "drive_id": "1gjRpkZWr4VYGf7dcWwQEnb9_B7fyyjT1",
+      "format": "image",
+      "file": "photos/lf-139067d0e0f4.webp",
+      "section": "objects",
+      "series": "Banners",
+      "display_title": "Frosty Family 18x12.5"
     }
   ],
   "home": [
