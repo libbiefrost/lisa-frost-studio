@@ -123,7 +123,7 @@ html.intro #intro.fly { background-color: transparent; transition: background-co
 #intro .fl i + i { opacity: 0; }
 #intro .fl.lower i:first-child { opacity: 0; }
 #intro .fl.lower i + i { opacity: 1; }
-.intro-ring.gone .circ, .intro-ring.gone .mono, .intro-ring.gone .spark { opacity: 0; transition: opacity .4s ease; }
+#intro .intro-ring.gone .circ, #intro .intro-ring.gone .mono, #intro .intro-ring.gone .spark { opacity: 0; transition: opacity .35s ease; }
 .intro-ring { position: relative; width: 0; height: 0; }
 .intro-ring .ch {
   position: absolute; left: 0; top: 0; font-family: "Lisa Frost", serif; line-height: 1; white-space: nowrap;
