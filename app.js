@@ -101,7 +101,9 @@ function workPage(id) {
 
 function aboutPage() {
   const about = content.about, box = make('div', null, 'prose');
-  box.append(make('h1', about.title));
+  const portrait = make('img', null, 'portrait');
+  portrait.src = 'assets/lisa-frost-portrait.webp'; portrait.alt = 'Lisa Frost'; portrait.width = 415; portrait.height = 640;
+  box.append(portrait, make('h1', about.title));
   for (const p of about.statement || []) box.append(make('p', p));
   const slots = [
     ['bio', 'Bio', (body, text) => text.split(/\n{2,}/).forEach(t => body.append(make('p', t.trim())))],

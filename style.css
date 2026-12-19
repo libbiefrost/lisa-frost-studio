@@ -71,6 +71,7 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
 
 /* About */
 .prose { max-width: 34em; margin: 40px auto 80px; font-size: 15px; line-height: 1.5; }
+.prose .portrait { width: 160px; height: auto; margin-bottom: 32px; }
 .prose h1 { font-size: inherit; margin-bottom: 28px; }
 .prose p { margin-bottom: 1em; }
 .prose .slot { margin-top: 40px; padding-top: 16px; border-top: var(--hair); }
