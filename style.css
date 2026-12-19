@@ -45,13 +45,14 @@ nav a, .control-toggle { color: var(--grey); transition: color .15s; }
 .control-toggle { padding: 12px 0; }
 .control-toggle:hover, .control-toggle[aria-expanded="true"], .control-toggle.active { color: var(--ink); }
 .control { position: relative; }
-.cols { display: flex; align-items: center; gap: 10px; margin-right: 4px; }
-.col-pick { display: flex; gap: 2px; height: 11px; width: 14px; padding: 0; align-items: stretch; }
-.col-pick[data-n="4"] { width: 18px; } .col-pick[data-n="6"] { width: 22px; gap: 1.5px; } .col-pick[data-n="8"] { width: 25px; gap: 1.5px; }
-@media (max-width: 1023px) { .col-pick[data-n="8"] { display: none; } }
-.col-pick i { flex: 1; background: #c4c4c4; transition: background .15s; }
-.col-pick:hover i { background: #888; }
-.col-pick[aria-pressed="true"] i { background: #000; }
+.cols { display: flex; align-items: center; gap: 14px; margin-right: 6px; }
+.col-pick { display: flex; align-items: center; gap: 2.5px; height: 20px; padding: 0 1px; }
+.col-pick i { width: 4.4px; height: 4.4px; border-radius: 50%; background: #ccc; transition: background .15s; }
+.col-pick[data-n="6"] i { width: 3.2px; height: 3.2px; gap: 2px; }
+.col-pick[data-n="8"] { gap: 2px; }
+.col-pick[data-n="8"] i { width: 2.4px; height: 2.4px; }
+.col-pick:hover i { background: #999; }
+.col-pick[aria-pressed="true"] i { background: var(--red); }
 .menu {
   position: absolute; right: 0; top: calc(100% + 6px); z-index: 3;
   min-width: 190px; max-height: 70vh; overflow-y: auto;
