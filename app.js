@@ -163,6 +163,11 @@ document.addEventListener('click', e => {
 function workPage(id) {
   const item = byId[id];
   if (!item || !visible(item)) return notFound();
+  // A thin back arrow: returns to the grid where they left it (same scroll, filter, sort, columns).
+  const back = make('button', null, 'back'); back.type = 'button'; back.setAttribute('aria-label', 'Back to all work');
+  back.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 12H4.5M10.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  back.onclick = goBack;
+  view.append(back);
   const focus = make('figure', null, 'focus');
   focus.style.margin = '0';
   focus.append(img(item, true));
@@ -272,9 +277,11 @@ function draw() {
 
 // Back returns to the same spot on the wall.
 const scrolled = {};
-let lastKey = null;
+let lastKey = null, steps = 0; // steps: pages visited inside the site this visit
+// Back from a piece: use the browser's history when it leads back into the site, otherwise go to the grid.
+function goBack() { if (steps > 0) history.back(); else location.hash = '#/'; }
 function onRoute() {
-  if (lastKey !== null) scrolled[lastKey] = scrollY;
+  if (lastKey !== null) { scrolled[lastKey] = scrollY; steps++; }
   const key = location.hash || '#/';
   draw();
   scrollTo(0, current().name !== 'work' && key in scrolled ? scrolled[key] : 0);
@@ -286,7 +293,7 @@ addEventListener('hashchange', onRoute);
 addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
   if (document.querySelector('.menu:not([hidden])')) closeMenus();
-  else if (current().name === 'work') history.back();
+  else if (current().name === 'work') goBack();
 });
 // Column picker: n thin bars per button, black when chosen. Phones hide 6 and 8.
 function buildCols() {

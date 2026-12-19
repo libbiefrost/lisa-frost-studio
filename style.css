@@ -77,6 +77,8 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
 .piece:hover img { opacity: .88; }
 
 /* One piece, then its collection beneath */
+.back { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: -8px 0 -36px -12px; position: relative; z-index: 1; color: var(--ink); opacity: .75; transition: opacity .15s; }
+.back:hover { opacity: 1; }
 .focus { display: flex; flex-direction: column; align-items: center; padding: 16px 0 40px; }
 .focus img { max-width: 100%; max-height: calc(100vh - 170px); width: auto; height: auto; }
 .label { margin-top: 14px; text-align: center; color: var(--grey); }
