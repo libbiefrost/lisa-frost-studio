@@ -121,6 +121,8 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
   .site-header { height: 52px; }
   .brand, nav a, .control-toggle { padding: 14px 0; }
   .prose .slot a { padding: 8px 0; width: fit-content; }
+  .back { margin: -10px 0 0 -12px; }
+  .focus { padding-top: 4px; }
   .menu button { padding: 10px 16px; }
   .menu { position: fixed; left: var(--edge); right: var(--edge); top: 58px; min-width: 0; }
 }
