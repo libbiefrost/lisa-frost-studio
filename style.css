@@ -61,14 +61,6 @@ nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
 
 main { padding: var(--edge); outline: none; min-height: 80vh; }
 
-/* Landing: her logo fills the first screen, artwork starts below the fold */
-.splash {
-  height: calc(100svh - 52px - 2 * var(--edge));
-  display: flex; align-items: center; justify-content: center;
-  padding: 6vh 6vw; margin-bottom: var(--edge);
-}
-.splash img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
-
 /* Masonry: columns are filled by app.js, shortest column first */
 .wall { display: flex; gap: var(--gap); align-items: flex-start; }
 .col { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--gap); }
@@ -111,7 +103,6 @@ main { padding: var(--edge); outline: none; min-height: 80vh; }
   :root { --edge: 16px; --gap: 10px; }
   .focus img { max-height: 70vh; }
   .prose { margin-top: 24px; }
-  .splash { padding: 4vh 2vw; }
   nav { gap: 16px; }
   .menu { position: fixed; left: var(--edge); right: var(--edge); top: 58px; min-width: 0; }
 }
@@ -123,6 +114,16 @@ html.intro #intro {
   background: #fff; cursor: pointer; transition: opacity .8s ease;
 }
 html.intro body { overflow: hidden; }
+html.intro .brand { visibility: hidden; }
+html.intro #intro.fly { background-color: transparent; transition: background-color .9s ease, opacity .6s ease; pointer-events: none; }
+#intro .fl { position: fixed; left: 0; top: 0; font-family: "Lisa Frost", serif; line-height: 1; white-space: nowrap; will-change: transform;
+  transition: transform 1.2s cubic-bezier(.65,0,.25,1), color 1.2s ease; }
+#intro .fl { display: grid; justify-items: center; }
+#intro .fl i { grid-area: 1 / 1; font-style: normal; transition: opacity .5s ease .35s; }
+#intro .fl i + i { opacity: 0; }
+#intro .fl.lower i:first-child { opacity: 0; }
+#intro .fl.lower i + i { opacity: 1; }
+.intro-ring.gone .circ, .intro-ring.gone .mono, .intro-ring.gone .spark { opacity: 0; transition: opacity .4s ease; }
 .intro-ring { position: relative; width: 0; height: 0; }
 .intro-ring .ch {
   position: absolute; left: 0; top: 0; font-family: "Lisa Frost", serif; line-height: 1; white-space: nowrap;

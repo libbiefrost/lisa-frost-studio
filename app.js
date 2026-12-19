@@ -93,11 +93,7 @@ function sorted(list) {
   return list;
 }
 function homePage() {
-  const splash = make('section', null, 'splash'), logo = make('img');
-  logo.src = 'assets/lisa-frost-logo.webp'; logo.alt = 'Lisa Frost'; logo.width = 1044; logo.height = 479;
-  splash.append(logo);
   const list = sorted(order.filter(x => visible(x) && matches(x)));
-  view.append(splash);
   if (list.length) view.append(wall(list));
   else view.append(make('p', 'Nothing here yet.', 'empty'));
 }
@@ -144,9 +140,7 @@ function closeMenus() {
 function applyWall() {
   if (current().name !== '') { location.hash = '#/'; return; }
   draw();
-  // Land on the artwork, just under the logo.
-  const w = view.querySelector('.wall, .empty');
-  if (w) scrollTo(0, w.getBoundingClientRect().top + scrollY - 70);
+  scrollTo(0, 0);
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('.control-toggle');
