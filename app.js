@@ -291,7 +291,7 @@ function buildCols() {
   const box = document.querySelector('.cols'); if (!box) return;
   box.replaceChildren(...COLS.map(n => {
     const b = make('button', null, 'col-pick'); b.type = 'button';
-    b.setAttribute('aria-label', n + ' columns'); b.setAttribute('aria-pressed', String(n === cols));
+    b.setAttribute('aria-label', n + ' columns'); b.setAttribute('aria-pressed', String(n === columnCount()));
     b.dataset.n = n;
     for (let i = 0; i < n; i++) b.append(make('i'));
     b.onclick = () => { cols = n; try { sessionStorage.setItem('lf.cols', n); } catch {} buildCols(); lastCols = columnCount(); draw(); };
@@ -299,7 +299,7 @@ function buildCols() {
   }));
 }
 let lastCols = 0;
-addEventListener('resize', () => { const n = columnCount(); if (n !== lastCols) { lastCols = n; draw(); } });
+addEventListener('resize', () => { const n = columnCount(); if (n !== lastCols) { lastCols = n; buildCols(); draw(); } });
 
 Promise.all([
   fetch('artwork.json').then(r => { if (!r.ok) throw Error('Could not read artwork.json'); return r.json(); }),
