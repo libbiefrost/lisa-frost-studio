@@ -1,6 +1,6 @@
 # Lisa Frost
 
-A minimal, static artist portfolio. White background, black hairline rules, shuffled artwork and related collections. No framework, service account, paid service or build step.
+A minimal, static artist portfolio. White background, black hairline rules. The home page is every piece in a freshly shuffled masonry wall; clicking a piece shows it large with the rest of its collection beneath. No framework, service account, paid service or build step.
 
 ## Run locally
 
@@ -14,7 +14,7 @@ Open http://localhost:8000. Do not open index.html directly: browsers block loca
 
 - `index.html`: page shell and nav
 - `style.css`: appearance and responsive layout (one file; change `--typeface` to swap the font)
-- `app.js`: hash routing and rendering (`#/`, `#/paintings`, `#/practice`, `#/objects`, `#/work/<id>`, `#/about`, `#/stories`, `#/edit`)
+- `app.js`: hash routing and rendering (`#/` shuffled wall, `#/work/<id>` piece + its collection, `#/about`, `#/edit`). Collections come from each item's `series`. Older links such as `#/paintings` land on the wall
 - `artwork.json`: titles, sections, series, source filenames, collections, working tags and derived colors, plus the `home` list of 12 ids
 - `content.json`: all site text (home intro, series intros, stories, About). Anything set to `TODO` stays hidden
 - `photos/`: 284 optimized WebP artwork files
