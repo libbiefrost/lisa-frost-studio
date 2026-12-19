@@ -7,7 +7,11 @@ const view = document.querySelector('#view');
 let data, content, items = [], byId = {}, order = [];
 // Wall view state: one filter at a time, one sort.
 let filter = null;          // { kind: 'medium' | 'subjects' | 'series', value, label }
-let sortBy = 'shuffle';     // 'shuffle' | 'color' | 'newest' | 'oldest'
+let sortBy = 'shuffle';     // 'shuffle' | 'color' | 'light' | 'newest' | 'oldest'
+// Columns the visitor picked (2, 4, 6 or 8), kept for the visit. Phones offer 2 and 4.
+const COLS = [2, 4, 6, 8];
+let cols = (() => { try { const v = +sessionStorage.getItem('lf.cols'); return COLS.includes(v) ? v : 4; } catch { return 4; } })();
+const colCap = () => innerWidth < 700 ? 4 : innerWidth < 1024 ? 6 : 8;
 
 // ---- Edit mode state (removals are kept in this browser only) ----
 let removed = [], showRemoved = false, lastRemoved = null, storageNotice = '';
@@ -60,7 +64,7 @@ function piece(item) {
 }
 
 // Masonry: drop each piece into the shortest column, using its known aspect ratio.
-const columnCount = () => { const w = innerWidth; return w >= 1400 ? 5 : w >= 1024 ? 4 : w >= 700 ? 3 : 2; };
+const columnCount = () => Math.min(cols, colCap());
 function wall(list, build = piece) {
   const n = columnCount(), el = make('div', null, 'wall');
   el.dataset.cols = n;
@@ -85,6 +89,7 @@ function matches(item) {
 const colorKey = item => item.hue == null ? 1000 + (1 - (item.light ?? 0.5)) : (item.hue + 15) % 360;
 function sorted(list) {
   if (sortBy === 'color') return [...list].sort((a, b) => colorKey(a) - colorKey(b));
+  if (sortBy === 'light') return [...list].sort((a, b) => (b.light ?? 0.5) - (a.light ?? 0.5));
   if (sortBy === 'newest' || sortBy === 'oldest') {
     const dir = sortBy === 'newest' ? -1 : 1;
     // Undated pieces go last, in their shuffled order.
@@ -120,17 +125,17 @@ function buildMenus() {
       f.append(menuButton(value, filter?.kind === kind && filter.value === value, () => { filter = { kind, value }; }));
     }
   }
-  const newest = sortBy === 'oldest' ? 'Oldest first' : 'Newest first';
   s.replaceChildren(
     menuButton('Shuffle', sortBy === 'shuffle', () => { sortBy = 'shuffle'; order = shuffle(items); }),
     menuButton('Color', sortBy === 'color', () => { sortBy = 'color'; }),
-    menuButton(newest + (sortBy === 'newest' || sortBy === 'oldest' ? '  ⇅' : ''), sortBy === 'newest' || sortBy === 'oldest',
-      () => { sortBy = sortBy === 'newest' ? 'oldest' : sortBy === 'oldest' ? 'newest' : 'newest'; }),
+    menuButton('Light to dark', sortBy === 'light', () => { sortBy = 'light'; }),
+    menuButton('Newest first', sortBy === 'newest', () => { sortBy = 'newest'; }),
+    menuButton('Oldest first', sortBy === 'oldest', () => { sortBy = 'oldest'; }),
   );
   const ft = document.querySelector('[data-menu="filter"]'), st = document.querySelector('[data-menu="sort"]');
   ft.textContent = filter ? filter.value : 'Filter';
   ft.classList.toggle('active', !!filter);
-  st.textContent = sortBy === 'shuffle' ? 'Sort' : sortBy === 'color' ? 'Color' : sortBy === 'newest' ? 'Newest' : 'Oldest';
+  st.textContent = { shuffle: 'Sort', color: 'Color', light: 'Light to dark', newest: 'Newest', oldest: 'Oldest' }[sortBy];
   st.classList.toggle('active', sortBy !== 'shuffle');
 }
 function closeMenus() {
@@ -281,6 +286,18 @@ addEventListener('keydown', e => {
   if (document.querySelector('.menu:not([hidden])')) closeMenus();
   else if (current().name === 'work') history.back();
 });
+// Column picker: n thin bars per button, black when chosen. Phones hide 6 and 8.
+function buildCols() {
+  const box = document.querySelector('.cols'); if (!box) return;
+  box.replaceChildren(...COLS.map(n => {
+    const b = make('button', null, 'col-pick'); b.type = 'button';
+    b.setAttribute('aria-label', n + ' columns'); b.setAttribute('aria-pressed', String(n === cols));
+    b.dataset.n = n;
+    for (let i = 0; i < n; i++) b.append(make('i'));
+    b.onclick = () => { cols = n; try { sessionStorage.setItem('lf.cols', n); } catch {} buildCols(); lastCols = columnCount(); draw(); };
+    return b;
+  }));
+}
 let lastCols = 0;
 addEventListener('resize', () => { const n = columnCount(); if (n !== lastCols) { lastCols = n; draw(); } });
 
@@ -292,5 +309,6 @@ Promise.all([
   for (const item of items) byId[item.id] = item;
   order = shuffle(items); // a fresh arrangement on every visit
   lastCols = columnCount();
+  buildCols();
   onRoute();
 }).catch(error => { view.textContent = error.message + '.'; });
